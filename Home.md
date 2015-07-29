@@ -1,6 +1,6 @@
 ## Start the emb6
 
-* [[Quick Start Guide]]
+* [Quick Start Guide](https://github.com/hso-esk/emb6/blob/master/doc/pdf/emb6.pdf)
 * [[Introduction to emb6]]
 * [[Our partners]]
 
