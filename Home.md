@@ -2,6 +2,7 @@
 
 * [[Quick Start Guide]]
 * [[Introduction to emb6]]
+* [[Our partners]]
 
 ## Developer guide
 
