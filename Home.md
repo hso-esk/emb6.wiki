@@ -1,3 +1,6 @@
+<img src="https://raw.github.com/hso-esk/_meta/master/emb6.png" width="300">
+<img src="https://raw.github.com/hso-esk/_meta/master/HS-Logo_blau_60.png" width="300">
+
 ## Start the emb6
 
 * [Quick Start Guide](https://github.com/hso-esk/emb6/blob/master/doc/pdf/emb6.pdf)
