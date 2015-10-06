@@ -51,3 +51,13 @@ GNU ARM tool chain or the AVR Atmel Studio to the PATH variable of the belonging
 
 
 ![MinGW_Path](https://raw.github.com/hso-esk/_meta/master/InstallGuide_MinGW_Path.png)
+
+##SCons
+SCons is a replacement for make with improved features. SCons is based on Python what makes the
+tool very powerful for the build process. To install SCons an installation of Phyton and the Phyton-
+Win32-Extensions for Windows is required. Download the from following URL:  
+Phyton version 2.7.9 32bit: https://www.python.org/downloads/release/python-279/ (python-2.7.9.msi)  
+Attention: SCons requires a Phyton version below 3.0.  
+Phyton-Win32-Extensions for version 2.7.9 32bit: http://sourceforge.net/projects/pywin32/les/ (pywin32-
+219.win32-py2.7.exe)  
+SCons version 2.3.4: http://www.scons.org/download.php (Windows installer: scons-2.3.4-setup.exe)
