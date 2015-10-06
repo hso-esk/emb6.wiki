@@ -80,7 +80,7 @@ Example setup:
 |Transmission Power |11dBm             |
 |Receive Sensitivity|-100dBm           |
 |Type of Modulation |MODULATION_QPSK100|
-*Example for target configuration*
+*Example for target configuration in file SConsTarget*
 
 ![SCons_Config_Targets_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_Targets_Xpro212.png)
 *Target configuration with SCons*
