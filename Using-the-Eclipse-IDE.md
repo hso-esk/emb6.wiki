@@ -2,10 +2,13 @@
 The installation guide describes the setup of the Eclipse IDE of the gcc toolchain for coding, flashing and debugging the emb6 targets.
 ##Supported Targets
 In the following table you will have an overview of the available targets with related information.
-**TARGET ****MCU ****RF ****TOOLCHAIN ****DEBUGGER**
-Atany900 ATMEGA1281 AT86RF212 avr-gcc 
-Efm32stk3600 EFM32LG990F256 AT86RF212b arm-none-eabi-gcc J-Link
-SamD20XplainedPro SAMD20J18 AT86RF212b arm-none-eabi-gcc OpenOCD
+
+|TARGET           |MCU                 |Transceiver      |TOOLCHAIN        |DEBUGGER|
+|-----------------|--------------------|-----------------|-----------------|--------|
+|Atany900         |ATMEGA1281          |AT86RF212        |avr-gcc          |        | 
+|Efm32stk3600     |EFM32LG990F256      |AT86RF212b       |arm-none-eabi-gcc|J-Link  |
+|SamD20XplainedPro|SAMD20J18 AT86RF212b|arm-none-eabi-gcc|OpenOCD          |        |
+
 ## Eclipse IDE
 Eclipse is an open source development environment and is used to develop the C/C++ based applications.
 Eclipse offers the possibilities to expand the functionality with plugins to the users need. For the selected
