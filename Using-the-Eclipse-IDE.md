@@ -81,6 +81,6 @@ Example setup:
 ![SCons_Config_Targets_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_Targets_Xpro212.png)
 
 ###SCons setup for the configurations
-To build the configurations using SCons the build command and the path has to be adapted as follow:
-**For Windows:** The default 'Build command' has to be modified exactly as shown in Figure 5.4 with
+To build the configurations using SCons the build command and the path has to be adapted as follow:  
+**For Windows:** The default 'Build command' has to be modified exactly as shown in Figure below with
 the '.bat' extension, i.e. Build command: 'scons.bat --target=cs_xpro_212'.
