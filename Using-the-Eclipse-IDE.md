@@ -82,7 +82,7 @@ Example setup:
 
 ###SCons setup for the configurations
 To build the configurations using SCons the build command and the path has to be adapted as follow:  
-**For Windows:** The default 'Build command' has to be modified exactly as shown in Figure below with
+**For Windows:** The default 'Build command' has to be modified exactly as shown in Figure [SCons_Config_BuildCmd_Behavior] with
 the '.bat' extension, i.e. Build command: 'scons.bat --target=cs_xpro_212'.
 
 ![SCons_Config_BuildCmd_Behavior](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_BuildCmd_Behavior.png)
