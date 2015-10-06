@@ -26,10 +26,6 @@ name- and path- substitutions as the debug configuration information matching to
 ![DebugConfig_OpenOCD_Path](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_OpenOCD_Path.png)
 *Path for OpenOCD Debugger*
 
-From the debugging menue the programming and debugging can be started:
-![DebugConfig_Menue](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_Menue.png)
-*Open dialog for available debug configurations*
-
 Set the programming configuration:
 ![OpenOCD_Main_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_OpenOCD_Main_Xpro212.png)
 *XPro212 debug configuration - main dialog*
@@ -37,3 +33,7 @@ Set the programming configuration:
 Set the debug configuration:
 ![OpenOCD_Debugger_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_OpenOCD_Debugger_Xpro212.png)
 *XPro212 debug configuration - debugger dialog*
+
+From the debugging menue the programming and debugging can be started:
+![DebugConfig_Menue](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_Menue.png)  
+*Open dialog for available debug configurations*
