@@ -69,11 +69,11 @@ SCons provide the possibility to set up the several required target configuratio
 This configuration can be build as described in the chapter below.  
 Example setup:
   
-|Setting            |Value            |
-|--------------     |-----------------|
-|Application        |coap as server   |
-|Board              |efm32stk3600     |
-|MAC Address        |0x30C0           |
-|Transmission Power |11dBm            |
-|Receive Sensitivity|-100dBm          |
-|Type of Modulation |MODULATION_BPSK20|
+|Setting            |Value             |
+|--------------     |------------------|
+|Application        |coap as server    |
+|Board              |samd20xpro_rf212  |
+|MAC Address        |0x20B0            |
+|Transmission Power |11dBm             |
+|Receive Sensitivity|-100dBm           |
+|Type of Modulation |MODULATION_QPSK100|
