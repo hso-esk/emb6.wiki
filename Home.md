@@ -21,7 +21,7 @@ modular software design allowing it to be used even on very restricted devices.
 * [[Troubleshooting]]
 * [[Comparing build sizes]]
 * [[Testing emb6]]
-* [[Using the Eclipse IDE for C and CPP]]
+* [[Using the Eclipse IDE]]
 * [[Debugging]]
 * [[Porting Guide]]
 
