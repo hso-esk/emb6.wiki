@@ -15,7 +15,7 @@ Attention: be sure to have built the .hex or .elf output file before programming
 ## Target Efm32Stk3600
 
 ## Target SamD20Xpro
-For the SamD20Xpro target the OpenOCD debugger is used. This target has a J-Link debug chip on board.  
+For the SamD20Xpro target the OpenOCD debugger is used. This target ("SAM D20 Xplained Pro Evaluation Kit") has a J-Link debug chip on board.  
 **For Windows:** Download the installation file from http://www.freddiechopin.info/en/download and unpack it at the desired location. Be sure to use the Windows binaries for x32 or x64, both versions are possible.  
 Open the preferences dialog at "Window->Preferences->Run/Debug->String Substitution" and add following
 name- and path- substitutions as the debug configuration information matching to your system.
