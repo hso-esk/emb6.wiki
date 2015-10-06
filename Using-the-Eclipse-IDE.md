@@ -25,3 +25,16 @@ https://eclipse.org/downloads/packages/release/Luna/R.
 
 Additional installation instructions can be found on:  
 http://www.eclipse.org/cdt/downloads.
+
+## GCC Toolchain
+### GCC Toolchain for ARM and AVR architecture
+Download and install the GCC tool chains for the ARM and AVR architecture from  
+https://launchpad.net/gcc-arm-embedded/+download  
+(Windows: gcc-arm-none-eabi-4_9-2014q4-20141203-win32.exe) and  
+http://www.atmel.com/microsite/atmel_studio6  
+In this Installation Guide Atmel Studio version 6.2 is used. For the ARM tool chain is version 4.9 is used.
+
+### GNU ARM Eclipse plugin
+With the GNU ARM Eclipse plugin a add-on is provided for the developer to setup and perform the compiling, linking and debugging. The GNU ARM Eclipse plugin can be installed directly using the Eclipse IDE with the included software update procedure at "Help/Install New Software...".  
+Add following software repository to have the plug in available:  
+http://gnuarmeclipse.sourceforge.net/updates
