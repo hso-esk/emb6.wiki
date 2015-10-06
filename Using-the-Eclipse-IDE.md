@@ -48,3 +48,5 @@ GNU ARM tool chain or the AVR Atmel Studio to the PATH variable of the belonging
 |------------|-----------------------------------------------------------------------|
 |ARM         | \GNU Tools ARM Embedded\4.9 2014q4\bin                                |
 |AVR         | \Atmel\Atmel Toolchain\AVR8 GCC\Native\3.4.1061\avr8-gnu-toolchain\bin|
+
+![MinGW_Path](https://raw.github.com/hso-esk/_meta/master/InstallGuide_MinGW_Path.png)
