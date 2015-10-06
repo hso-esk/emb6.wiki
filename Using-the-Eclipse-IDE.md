@@ -42,7 +42,7 @@ http://gnuarmeclipse.sourceforge.net/updates
 ![GNU_ARM_PlugIn](https://raw.github.com/hso-esk/_meta/master/InstallGuide_GNU_ARM_PlugIn.PNG)
 
 Open the property dialog at "Project->Properties->C/C++-Build->Environment" and add the path of
-GNU ARM tool chain or the AVR Atmel Studio to the PATH variable of the belonging conguration.
+GNU ARM tool chain or the AVR Atmel Studio to the PATH variable of the belonging configuration.
 
 |Architecture|Path                                                                   |
 |------------|-----------------------------------------------------------------------|
@@ -60,7 +60,7 @@ Phyton version 2.7.9 (32bit):
 https://www.python.org/downloads/release/python-279/ (python-2.7.9.msi)  
 Attention: SCons requires a Phyton version below 3.0.  
 Phyton-Win32-Extensions for version 2.7.9 32bit:  
-http://sourceforge.net/projects/pywin32/les/ (pywin32-219.win32-py2.7.exe)  
+http://sourceforge.net/projects/pywin32/files/ (pywin32-219.win32-py2.7.exe)  
 SCons version 2.3.4:  
 http://www.scons.org/download.php (Windows installer: scons-2.3.4-setup.exe)
 
@@ -79,3 +79,6 @@ Example setup:
 |Type of Modulation |MODULATION_QPSK100|
 
 ![SCons_Config_Targets_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_Targets_Xpro212.png)
+
+###SCons setup for the configurations
+To build the configurations using SCons the build command and the path has to be adapted as follow:
