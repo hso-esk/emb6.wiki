@@ -67,7 +67,8 @@ http://www.scons.org/download.php (Windows installer: scons-2.3.4-setup.exe)
 ###Setup the target congurations
 SCons provide the possibility to set up the several required target conguration in the SConsTarget le.
 This conguration can be build as described in the chapter below.
-Example setup:  
+Example setup:
+  
 |Setting            |Value            |
 |--------------     |-----------------|
 |Application        |coap as server   |
