@@ -24,3 +24,7 @@ name- and path- substitutions as the debug configuration information matching to
 
 From the debugging menue the programming and debugging can be started.
 ![DebugConfig_Menue](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_Menue.png)
+
+![OpenOCD_Main_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_OpenOCD_Main_Xpro212.png)
+
+![OpenOCD_Debugger_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_OpenOCD_Debugger_Xpro212.png)
