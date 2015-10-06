@@ -15,15 +15,14 @@ Eclipse offers the possibilities to expand the functionality with plugins to the
 targets a cross-compiler and linker has to be installed. Therefore a basic environment for building C/C++
 programs is necessary. To complete the environment a debugger has to be installed. 
 
-Download the latest version of eclipse from:
+Download the latest version of eclipse from:  
 https://eclipse.org/downloads/
 
-With the compatible IDE extension for C/C++ Developer (CDT) and install the IDE. The version used
-for this installation guide was Kepler:
+With the compatible IDE extension for C/C++ Developer (CDT) and install the IDE. The download for Kepler:  
 https://eclipse.org/downloads/packages/release/Kepler/SR2
 
-But the version Luna is also possible:
+But the version Luna is also possible:  
 https://eclipse.org/downloads/packages/release/Luna/R.
 
-Additional installation instructions can be found on:
+Additional installation instructions can be found on:  
 http://www.eclipse.org/cdt/downloads.
