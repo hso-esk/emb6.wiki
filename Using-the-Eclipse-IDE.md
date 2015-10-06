@@ -8,6 +8,7 @@ In the following table you will have an overview of the available targets with r
 |Atany900         |ATMEGA1281          |AT86RF212        |avr-gcc          |        | 
 |Efm32stk3600     |EFM32LG990F256      |AT86RF212b       |arm-none-eabi-gcc|J-Link  |
 |SamD20XplainedPro|SAMD20J18 AT86RF212b|arm-none-eabi-gcc|OpenOCD          |        |
+Table: Supported Targets
 
 ## Eclipse IDE
 Eclipse is an open source development environment and is used to develop the C/C++ based applications.
