@@ -7,7 +7,7 @@ http://www.atmel.com/microsite/atmelstudio6/ and install it.
 Attention: be sure to have built the .hex or .elf output file before programming the application.
 
 ![DevicePrg_AVRStudio](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DevicePrg_AVRStudio.png)
-* Device programming with AVR-Studio*
+*Device programming with AVR-Studio*
 
 ## Target Atany900Basic
 
