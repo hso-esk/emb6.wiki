@@ -82,3 +82,5 @@ Example setup:
 
 ###SCons setup for the configurations
 To build the configurations using SCons the build command and the path has to be adapted as follow:
+**For Windows:** The default 'Build command' has to be modified exactly as shown in Figure 5.4 with
+the '.bat' extension, i.e. Build command: 'scons.bat --target=cs_xpro_212'.
