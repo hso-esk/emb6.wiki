@@ -64,9 +64,9 @@ http://sourceforge.net/projects/pywin32/les/ (pywin32-219.win32-py2.7.exe)
 SCons version 2.3.4:  
 http://www.scons.org/download.php (Windows installer: scons-2.3.4-setup.exe)
 
-###Setup the target congurations
-SCons provide the possibility to set up the several required target conguration in the SConsTarget le.
-This conguration can be build as described in the chapter below.
+###Setup the target cofigurations
+SCons provide the possibility to set up the several required target configuration in the SConsTarget file.
+This configuration can be build as described in the chapter below.  
 Example setup:
   
 |Setting            |Value            |
