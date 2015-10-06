@@ -7,6 +7,7 @@ http://www.atmel.com/microsite/atmelstudio6/ and install it.
 Attention: be sure to have built the .hex or .elf output file before programming the application.
 
 ![DevicePrg_AVRStudio](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DevicePrg_AVRStudio.png)
+* Device programming with AVR-Studio*
 
 ## Target Atany900Basic
 
@@ -21,12 +22,16 @@ Open the preferences dialog at "Window->Preferences->Run/Debug->String Substitut
 name- and path- substitutions as the debug configuration information matching to your system.
 
 ![DebugConfig_OpenOCD_Path](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_OpenOCD_Path.png)
+*Path for OpenOCD Debugger*
 
 From the debugging menue the programming and debugging can be started:
 ![DebugConfig_Menue](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_Menue.png)
+*Open dialog for available debug configurations*
 
 Set the programming configuration:
 ![OpenOCD_Main_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_OpenOCD_Main_Xpro212.png)
+*XPro212 debug configuration - main dialog*
 
 Set the debug configuration:
 ![OpenOCD_Debugger_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_DebugConfig_OpenOCD_Debugger_Xpro212.png)
+*XPro212 debug configuration - debugger dialog*
