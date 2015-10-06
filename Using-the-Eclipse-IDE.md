@@ -8,7 +8,7 @@ In the following table you will have an overview of the available targets with r
 |Atany900         |ATMEGA1281          |AT86RF212        |avr-gcc          |        | 
 |Efm32stk3600     |EFM32LG990F256      |AT86RF212b       |arm-none-eabi-gcc|J-Link  |
 |SamD20XplainedPro|SAMD20J18 AT86RF212b|arm-none-eabi-gcc|OpenOCD          |        |
-Table: Supported Targets
+*Supported Targets*
 
 ## Eclipse IDE
 Eclipse is an open source development environment and is used to develop the C/C++ based applications.
@@ -41,7 +41,7 @@ Add following software repository to have the plug in available:
 http://gnuarmeclipse.sourceforge.net/updates
 
 ![GNU_ARM_PlugIn](https://raw.github.com/hso-esk/_meta/master/InstallGuide_GNU_ARM_PlugIn.PNG)
-*InstallGuide_GNU_ARM_PlugIn*
+*Installation of GNU ARM PlugIn*
 
 Open the property dialog at "Project->Properties->C/C++-Build->Environment" and add the path of
 GNU ARM tool chain or the AVR Atmel Studio to the PATH variable of the belonging configuration.
@@ -50,9 +50,10 @@ GNU ARM tool chain or the AVR Atmel Studio to the PATH variable of the belonging
 |------------|-----------------------------------------------------------------------|
 |ARM         | \GNU Tools ARM Embedded\4.9 2014q4\bin                                |
 |AVR         | \Atmel\Atmel Toolchain\AVR8 GCC\Native\3.4.1061\avr8-gnu-toolchain\bin|
-
+*Path for GNU ARM and AVR Toolchain*
 
 ![MinGW_Path](https://raw.github.com/hso-esk/_meta/master/InstallGuide_MinGW_Path.png)
+*Path for GNU ARM Toolchain*
 
 ##SCons
 SCons is a replacement for make with improved features. SCons is based on Python what makes the
@@ -79,19 +80,24 @@ Example setup:
 |Transmission Power |11dBm             |
 |Receive Sensitivity|-100dBm           |
 |Type of Modulation |MODULATION_QPSK100|
+*Example for target configuration*
 
 ![SCons_Config_Targets_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_Targets_Xpro212.png)
+*Target configuration with SCons*
 
 ###SCons setup for the configurations
 To build the configurations using SCons the build command and the path has to be adapted as follow:  
-**For Windows:** The default 'Build command' has to be modified exactly as shown in Figure [SCons_Config_BuildCmd_Behavior] with
+**For Windows:** The default 'Build command' has to be modified exactly as shown in Figure below with
 the '.bat' extension, i.e. Build command: 'scons.bat --target=cs_xpro_212'.
 
-![SCons_Config_BuildCmd_Behavior](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_BuildCmd_Behavior.png)
-
 ![SCons_Config_BuildCmd_BuilderSettings](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_BuildCmd_BuilderSettings.png)
+*Setup for SCons build settings*
+
+![SCons_Config_BuildCmd_Behavior](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_BuildCmd_Behavior.png)
+*Setup for SCons build behavior*
 
 ![SCons_Config_Path](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_Path.png)
+*Path for SCons build procedure for Windows*
 
 **Attention:** Do not add the path to the global Windows PATH environment variable. Use the Eclipse
 specific PATH variable as shown in figure above to get access to the tool chain. Adapt the settings described
