@@ -90,3 +90,9 @@ the '.bat' extension, i.e. Build command: 'scons.bat --target=cs_xpro_212'.
 ![SCons_Config_BuildCmd_BuilderSettings](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_BuildCmd_BuilderSettings.png)
 
 ![SCons_Config_Path](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_Path.png)
+
+Attention: Do not add the path to the global Windows PATH environment variable. Use the Eclipse
+specific PATH variable as shown in figure above to get access to the tool chain. Adapt the settings described
+above to your local settings and add this path setting to all used configurations.
+
+**For Linux**: The build command is accordingly 'scons target=cs_xpro_212!
