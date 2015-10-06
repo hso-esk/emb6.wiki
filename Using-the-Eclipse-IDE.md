@@ -95,4 +95,4 @@ the '.bat' extension, i.e. Build command: 'scons.bat --target=cs_xpro_212'.
 specific PATH variable as shown in figure above to get access to the tool chain. Adapt the settings described
 above to your local settings and add this path setting to all used configurations.
 
-**For Linux:** The build command is accordingly 'scons target=cs_xpro_212!
+**For Linux:** The build command is accordingly 'scons target=cs_xpro_212'. A special path setting is not necessary in the Linux environment.
