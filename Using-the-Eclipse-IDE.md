@@ -13,13 +13,17 @@ In the following table you will have an overview of the available targets with r
 Eclipse is an open source development environment and is used to develop the C/C++ based applications.
 Eclipse offers the possibilities to expand the functionality with plugins to the users need. For the selected
 targets a cross-compiler and linker has to be installed. Therefore a basic environment for building C/C++
-programs is necessary. To complete the environment a debugger has to be installed. Download the latest
-version of eclipse from:
+programs is necessary. To complete the environment a debugger has to be installed. 
+
+Download the latest version of eclipse from:
 https://eclipse.org/downloads/
-with the compatible IDE extension for C/C++ Developer (CDT) and install the IDE. The version used
+
+With the compatible IDE extension for C/C++ Developer (CDT) and install the IDE. The version used
 for this installation guide was Kepler:
 https://eclipse.org/downloads/packages/release/Kepler/SR2
-but the version Luna is also possible:
+
+But the version Luna is also possible:
 https://eclipse.org/downloads/packages/release/Luna/R.
+
 Additional installation instructions can be found on:
 http://www.eclipse.org/cdt/downloads.
