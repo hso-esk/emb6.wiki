@@ -1,4 +1,5 @@
-# 6LoWPAN
+# Indroduction
+## 6LoWPAN
 In the last decade, IPv6 over Low power Wireless Personal Area Networks, also known as 6LoWPAN,
 has well evolved as a primary contender for short range wireless communication and holds the promise
 of an Internet of Things, which is completely based on the Internet Protocol.
@@ -8,7 +9,7 @@ layer it is possible to make use of IPv6 in small and constrained wireless netwo
 IEEE 802.15.4 standard.
 In the meantime, various 6LoWPAN implementations are available, be it open source or commercial.
 One of the open source implementations is the C-based emb6 stack which is described in this document.
-# Use Cases
+## Use Cases
 The emb6-stack is optimized for the use in constrained devices without an operation system. The stack
 operates event driven with a scalable buer handling for optimization on dierent platforms.
 The typical eld of application is in wireless sensor networks, e.g. for home automation or industrial
