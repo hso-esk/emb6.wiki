@@ -12,8 +12,7 @@ In the following table you will have an overview of the available targets with r
 ## Eclipse IDE
 Eclipse is an open source development environment and is used to develop the C/C++ based applications.
 Eclipse offers the possibilities to expand the functionality with plugins to the users need. For the selected
-targets a cross-compiler and linker has to be installed. Therefore a basic environment for building C/C++
-programs is necessary. To complete the environment a debugger has to be installed. 
+targets a cross-compiler and linker has to be installed. The emb6-Stack uses the gcc-toolchain. To complete the environment a board dependend debugger has to be installed. 
 
 Download the latest version of eclipse from:  
 https://eclipse.org/downloads/
