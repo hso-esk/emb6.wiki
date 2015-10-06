@@ -40,3 +40,10 @@ Add following software repository to have the plug in available:
 http://gnuarmeclipse.sourceforge.net/updates
 
 ![GNU_ARM_PlugIn](https://raw.github.com/hso-esk/_meta/master/InstallGuide_GNU_ARM_PlugIn.PNG)
+
+Open the property dialog at "Project->Properties->C/C++-Build->Environment" and add the path of
+GNU ARM tool chain or the AVR Atmel Studio to the PATH variable of the belonging conguration.
+|Architecture|Path                                                                   |
+|------------|-----------------------------------------------------------------------|
+|ARM         | \GNU Tools ARM Embedded\4.9 2014q4\bin                                |
+|AVR         | \Atmel\Atmel Toolchain\AVR8 GCC\Native\3.4.1061\avr8-gnu-toolchain\bin|
