@@ -38,4 +38,5 @@ In this Installation Guide Atmel Studio version 6.2 is used. For the ARM tool ch
 With the GNU ARM Eclipse plugin a add-on is provided for the developer to setup and perform the compiling, linking and debugging. The GNU ARM Eclipse plugin can be installed directly using the Eclipse IDE with the included software update procedure at "Help/Install New Software...".  
 Add following software repository to have the plug in available:  
 http://gnuarmeclipse.sourceforge.net/updates
+
 ![GNU_ARM_PlugIn](https://raw.github.com/hso-esk/_meta/master/InstallGuide_GNU_ARM_PlugIn.PNG)
