@@ -18,7 +18,7 @@ Attention: be sure to have built the .hex or .elf output file before programming
 ## Target SamD20Xpro
 For the SamD20Xpro target the OpenOCD debugger is used. This target ("SAM D20 Xplained Pro Evaluation Kit") has a J-Link debug chip on board.  
 **For Windows:** Download the installation file (OpenOCD-0.8.0-Win32.zip) from http://www.freddiechopin.info/en/download and unpack it at your desired location. Be sure to use the Windows binaries for x32 or x64, both versions are possible.  
-**For Linux:** Download the installation file from http://sourceforge.net/projects/openocd/files/openocd/ and install it. Use version 0.8.0 to have the actual debug configuration files available. 
+**For Linux:** Download the installation file (OpenOCD-0.8.0-Win32.zip) from http://sourceforge.net/projects/openocd/files/openocd/ and install it. Use version 0.8.0 to have the actual debug configuration files available. 
 
 Open the preferences dialog at "Window->Preferences->Run/Debug->String Substitution" and add following
 name- and path- substitutions as the debug configuration information matching to your system.
