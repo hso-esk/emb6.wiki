@@ -80,10 +80,10 @@ Example setup:
 |Transmission Power |11dBm             |
 |Receive Sensitivity|-100dBm           |
 |Type of Modulation |MODULATION_QPSK100|
-*Example for target configuration in file SConsTarget*
+*Example for target configuration*
 
 ![SCons_Config_Targets_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_Targets_Xpro212.png)
-*Target configuration with SCons*
+*Target configuration with SCons in the file SConsTarget*
 
 ###SCons setup for the configurations
 To build the configurations using SCons the build command and the path has to be adapted as follow:  
@@ -91,13 +91,13 @@ To build the configurations using SCons the build command and the path has to be
 the '.bat' extension, i.e. Build command: 'scons.bat --target=cs_xpro_212'.
 
 ![SCons_Config_BuildCmd_BuilderSettings](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_BuildCmd_BuilderSettings.png)
-*Setup for SCons build settings*
+*Setup for SCons builder settings*
 
 ![SCons_Config_BuildCmd_Behavior](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_BuildCmd_Behavior.png)
 *Setup for SCons build behavior*
 
 ![SCons_Config_Path](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_Path.png)
-*Path for SCons build procedure for Windows*
+*Path for the SCons build procedure for Windows*
 
 **Attention:** Do not add the path to the global Windows PATH environment variable. Use the Eclipse
 specific PATH variable as shown in figure above to get access to the tool chain. Adapt the settings described
