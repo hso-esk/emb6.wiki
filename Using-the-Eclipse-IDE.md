@@ -63,3 +63,16 @@ Phyton-Win32-Extensions for version 2.7.9 32bit:
 http://sourceforge.net/projects/pywin32/les/ (pywin32-219.win32-py2.7.exe)  
 SCons version 2.3.4:  
 http://www.scons.org/download.php (Windows installer: scons-2.3.4-setup.exe)
+
+###Setup the target congurations
+SCons provide the possibility to set up the several required target conguration in the SConsTarget le.
+This conguration can be build as described in the chapter below.
+Example setup:  
+|Setting            |Value            |
+|--------------     |-----------------|
+|Application        |coap as server   |
+|Board              |efm32stk3600     |
+|MAC Address        |0x30C0           |
+|Transmission Power |11dBm            |
+|Receive Sensitivity|-100dBm          |
+|Type of Modulation |MODULATION_BPSK20|
