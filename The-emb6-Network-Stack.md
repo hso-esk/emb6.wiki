@@ -46,3 +46,20 @@ in figure 2.1. Well-defined interfaces allow easy exchange, modification or remo
 needed. Furthermore, development and maintenance efforts will be decreased.
 
 ![stack architecture](https://raw.github.com/hso-esk/_meta/master/stackarch.png)
+
+Figure 2.1 shows the basic architecture of the emb6 network stack with its networking core in the middle
+of the block diagram. The Networking core handles the network related tasks, mainly the communication
+part, whereas the different tasks have been split up into several layers. Beginning on top at the Applica-
+tion Layer (APL), usually serving as interface to the device application, requests will be forwarded layer
+by layer down to the physical layer (PHY) which is responsible for the implementation of the RF-module
+drivers. A detailed description of the single layers can be seen from ch. 2.4.1 to ch. 2.4.5.
+Besides the networking core, a separate so called Utility Module implements all common functionalities
+such as timer and event handling, which are used by all other layers and modules. A detailed description
+of the Utility Module can be found in ch. 3.6.
+To support different hardware platforms including different microcontrollers, RF modules and target
+boards all hardware dependent parts of the emb6 networking stack are encapsulated in a separate so-
+called Board Support Package (BSP) which is accessing a hardware dependent hardware abstraction
+layer (HAL). This allows easy porting of the emb6 Networking Stack across different hardware plat-
+forms. Detailed descriptions of the BSP/HAL architecture can be found in 3.6.4. Furthermore the emb6
+Porting Guide (under construction) provides all information and instructions needed to port the emb6
+Networking Stack onto a new platform.
