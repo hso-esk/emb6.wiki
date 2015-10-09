@@ -1,5 +1,4 @@
-Since the emb6 Networking Stack was mainly developed for the usage with resource constrained em-
-bedded devices, benchmarks especially regarding to memory consumption in FLASH and RAM are key
+Since the emb6 Networking Stack was mainly developed for the usage with resource constrained embedded devices, benchmarks especially regarding to memory consumption in FLASH and RAM are key
 points of the stack implementation. As the emb6 Networking Stack can be configured in many ways and
 all changes within a configuration affect the resulting memory usage, it is nearly impossible to provide a
 common number here. However the following table 2.1 gives a basic overview of the memory consump-
