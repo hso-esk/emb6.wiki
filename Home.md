@@ -13,7 +13,9 @@ modular software design allowing it to be used even on very restricted devices.
 
 * [Quick Start Guide](https://github.com/hso-esk/emb6/blob/master/doc/pdf/emb6.pdf)
 * [[Introduction]]
-* [[Our partners]]
+* [[The emb6 Network Stack]]
+* [[using emb6]]
+* [[Demo Applications]]
 
 ## Developer guide
 
@@ -30,3 +32,4 @@ modular software design allowing it to be used even on very restricted devices.
 
 * [[FAQ]]
 * [[Hardware platforms]]
+* [[Our partners]]
