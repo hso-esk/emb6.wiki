@@ -7,7 +7,7 @@ tion caused by the different configuration based on a sample implementation for 
 gnu-gcc compiler and activated code optimization level.
 
 |Stack configuration|stk3600   |xpro_212b |atany900  |atany900_rfd|
+|-------------------|----------|----------|----------|------------|
 |                   |Flash/RAM |Flash/RAM |Flash/RAM |Flash/RAM   |
 |                   |45,7/3,4kB|46,9/3,4kB|46,6/2,8kB|21,4/1,0kB  |
-|-------------------|----------|----------|----------|------------|
 |COAP               |          |          |          |            |
