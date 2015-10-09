@@ -37,3 +37,10 @@ the help of centralized configuration files.
 ETSI, LWM2M
 * **Security Support** - A DTLS1.2 protocol stack from the same protocol family can be integrated
 to ensure transport layer security [3].
+
+##Architecture
+The basic architecture of most of the network stacks follows the so-called Open Systems Interconnection
+(ISO OSI) reference model, which splits a stack and its communication tasks into several vertical layers.
+The network related parts of the emb6 network stack also follow this strict layered architecture as shown
+in figure 2.1. Well-defined interfaces allow easy exchange, modification or removal of single layers as
+needed. Furthermore, development and maintenance efforts will be decreased.
