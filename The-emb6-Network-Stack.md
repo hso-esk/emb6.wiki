@@ -75,10 +75,12 @@ which both are also part of this APL.
 * **ETSI** - Under Development
 * **LWM2M** - Under Development  
 If there is no need for an APL or a proprietary APL shall be used, it is also possible to make direct use
-of the underlying TPL's socket interface and to communicate using the available transport protocols.  
+of the underlying TPL's socket interface and to communicate using the available transport protocols.
+
 ###Transport layer (socket interface)
 The transport layer is based on the uIP embedded TCP/IP Stack [?]. The transport layer in this stack
 actually supports only UDP and provides a socket interface to use the data transfer over UDP.
+
 ###Network layer
 The network layer contains two sublayers, the upper IPv6 layer and the lower 6LoWPAN adaption layer.
 The IPv6 layer includes the routing protocol (RPL) , ICMPv6 and the neighbor discovery protocol
@@ -86,17 +88,21 @@ The IPv6 layer includes the routing protocol (RPL) , ICMPv6 and the neighbor dis
 The 6LoWPAN adaptation layer provides IPv6 and UDP header compression and fragmentation to
 transport IPv6 packets with a maximum transmission (MTU) of 1280 bytes over IEEE 802.15.4 with a
 MTU of 127 byte.
+
 ###MAC layer (to be extended with a real mac protocol)
 Actually just wrapper functions for stable functionality for IEEE802.15.4 (but no full feature).
 Radio duty cycle as a part of IEEE 802.15.4 but not used at the moment.
 At the moment CSMA functionality is done by the radio transceiver.
+
 ###PHY layers
 The physical layer is represented by the radio-interface driver and supports hardware depended func-
 tionality of the transceiver, e.g. CSMA and auto retransmission.
+
 ###Utility Module
 The Utility Module provides services to all layers of the emb6 network stack. Here the main event
 processing and timer handling is done. Also the queue- and packet buer management is implemented
 in this part of the stack.
+
 ##API architecture
 The emb6 network stack makes use of a structure which is declared in the main function. This structure
 is named "netstack struct". The netstack structure contains a pointer for each layer which points
