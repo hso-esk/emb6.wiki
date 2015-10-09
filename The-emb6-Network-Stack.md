@@ -44,3 +44,5 @@ The basic architecture of most of the network stacks follows the so-called Open 
 The network related parts of the emb6 network stack also follow this strict layered architecture as shown
 in figure 2.1. Well-defined interfaces allow easy exchange, modification or removal of single layers as
 needed. Furthermore, development and maintenance efforts will be decreased.
+
+![stack architecture](stackarch.png)
