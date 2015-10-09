@@ -45,4 +45,4 @@ The network related parts of the emb6 network stack also follow this strict laye
 in figure 2.1. Well-defined interfaces allow easy exchange, modification or removal of single layers as
 needed. Furthermore, development and maintenance efforts will be decreased.
 
-![stack architecture](stackarch.png)
+![stack architecture](https://raw.github.com/hso-esk/_meta/master/stackarch.png)
