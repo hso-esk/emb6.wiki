@@ -73,9 +73,9 @@ the application, different APLs may be used whereas the following are currently 
 adapted and optimized for the IoT. It is based on restful services and an according rest-engine
 which both are also part of this APL.
 * **ETSI** - Under Development
-* **LWM2M** - Under Development
+* **LWM2M** - Under Development  
 If there is no need for an APL or a proprietary APL shall be used, it is also possible to make direct use
-of the underlying TPL's socket interface and to communicate using the available transport protocols.
+of the underlying TPL's socket interface and to communicate using the available transport protocols.  
 ###Transport layer (socket interface)
 The transport layer is based on the uIP embedded TCP/IP Stack [?]. The transport layer in this stack
 actually supports only UDP and provides a socket interface to use the data transfer over UDP.
