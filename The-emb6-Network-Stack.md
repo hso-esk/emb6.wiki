@@ -4,3 +4,28 @@ Things (IoT). Therefore the emb6 Networking Stacks implements all the necessary 
 protocol as described in chapter 6LowPAN. Furthermore it provides additional functionalities such as different
 application layers and utilities. The following subchapters describe the features, basic concepts and the
 architecture of the emb6 Networking Stack.
+
+## Features, Concepts and Benchmarks
+There are several IoT capable stacks available may it be on open source or on commercial basis. The
+emb6 Networking Stack provides several salient features making it a unique oering. The main features
+and concepts of the stack are the following:
+*  Event Driven Operation - Very small RAM overhead, one memory stack for the whole system.
+*  Scalable Buffer Handling - A common buffer module is used across layer and module boundaries.
+This decreases memory usage and furthermore provides scalability for usage on dierent hardware
+configurations and limitations.
+*  Static memory management - For additional stability during runtime.
+*  Compile Time Options - Usage of different compile-time settings help to make an optimum
+selection regarding to the anticipated use cases as well as to the hardware limitations such as
+memory size or computing performance.
+* Run Time Options - Many stack parameters are accessible and changeable during runtime via
+remote management.
+* Full IPv6 support - The integrated IPv6 protocol is based on the uIP-Stack [1]. This provides
+full IPv6 support and guarantees further support and maintenance.
+* BSP and HAL Abstraction - Hardware dependencies are abstracted with a Board Support
+Package (BSP) which oers an API between the target and the applications and with a hardware
+abstraction layer Hardware Abstraction Layer (HAL), which allows independence from the used
+microcontroller IC.
+2 V0.5
+2 The emb6 Network Stack
+* Optimized for use in constrained devices - The scalability of the stack enables a manifold
+
