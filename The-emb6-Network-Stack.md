@@ -7,11 +7,11 @@ architecture of the emb6 Networking Stack.
 
 ## Features, Concepts and Benchmarks
 There are several IoT capable stacks available may it be on open source or on commercial basis. The
-emb6 Networking Stack provides several salient features making it a unique oering. The main features
+emb6 Networking Stack provides several salient features making it a unique offering. The main features
 and concepts of the stack are the following:
 *  **Event Driven Operation** - Very small RAM overhead, one memory stack for the whole system.
 *  **Scalable Buffer Handling** - A common buffer module is used across layer and module boundaries.
-This decreases memory usage and furthermore provides scalability for usage on dierent hardware
+This decreases memory usage and furthermore provides scalability for usage on different hardware
 configurations and limitations.
 *  **Static memory management** - For additional stability during runtime.
 *  **Compile Time Options** - Usage of different compile-time settings help to make an optimum
@@ -63,3 +63,17 @@ layer (HAL). This allows easy porting of the emb6 Networking Stack across differ
 forms. Detailed descriptions of the BSP/HAL architecture can be found in 3.6.4. Furthermore the emb6
 Porting Guide (under construction) provides all information and instructions needed to port the emb6
 Networking Stack onto a new platform.
+
+##Description of the Layers
+###Application layer
+###Transport layer (socket interface)
+###Network layer
+###MAC layer (to be extended with a real mac protocol)
+###PHY layers
+###Utility Module
+##API architecture
+The emb6 network stack makes use of a structure which is declared in the main function. This structure
+is named "netstack struct". The netstack structure contains a pointer for each layer which points
+to a structure with functions provided by the layer. With the pointers the layer specic functions
+for initializing and packet processing are used. The type denition of the netstack structure gives an
+overview of the layer structures, cf. Listing 2.1.
