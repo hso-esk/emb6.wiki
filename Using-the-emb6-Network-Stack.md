@@ -115,7 +115,7 @@ cases. Table 3.1 shows the most important parameters.
 |RPL Section      |RPL_LEAF_ONLY     |FALSE          |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
 |                 |UIP_CONF_IPV6_RPL |TRUE           |Enable/Disable RPL|
 |                 |RPL_CONF_STATS    |FALSE          |Enable/Disable RPL statistics|
-|                 |RPL_CONF_DAO _LATENCY|bsp_get(E_BSP_GET_TRES)|Set board depended latency|
+|                 |RPL_CONF_DAO _LATENCY|bsp_get (E_BSP_GET_TRES)|Set board depended latency|
 |                 |RPL_CONF_DAG_MC   |RPL_DAG_MC_ETX |Routing metric|
 
 ###Reduced Function Device (RFD)
