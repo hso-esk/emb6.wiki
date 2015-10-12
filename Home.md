@@ -15,6 +15,8 @@ modular software design allowing it to be used even on very restricted devices.
 * [[Introduction]]
 * [[The emb6 Network Stack]]
 * [[Setup the emb6 Network Stack]]
+* [[Getting started with emb6 Network Stack]]
+* [[Functional description emb6 Network Stack]]
 * [[Demo Applications]]
 
 ## Developer guide
