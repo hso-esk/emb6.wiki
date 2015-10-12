@@ -74,3 +74,4 @@ The structure of the emb6 repository is shown in Figure 3.1.
 |-- tools
 `-- utils
 ```
+##emb6 stack setup parameters
