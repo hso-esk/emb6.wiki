@@ -92,7 +92,7 @@ cessor instructions. With them, it is possible to configure the stack for indivi
 cases. Table 3.1 shows the most important parameters.
 
 |Section          |Parameter           |Default Value  |Description    |
-|-----------------|--------------------|---------------|---------------|
+|-----------------|--------------------|---------------|:---------------:|
 |Application Layer|EMB_USE_DAGROOT     |FALSE          |If TRUE node act as DAG root|
 |                 |NETWORK_PREFIX_DODAG|0xaaaa, 0x0000, 0x0000, 0x0000|IPv6 network prefix for dag root|
 |Transport Layer  |UIP_CONF_UDP        |FALSE          |Define using UDP|
