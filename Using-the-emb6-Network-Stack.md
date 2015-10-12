@@ -131,3 +131,10 @@ parameters shown in table 3.2 are set.
 |Neighbor Discovery Configuration|UIP_ND6_SEND_RA|FALSE|Enable/disable router advertisement sending, not needed when using RPL|
 |                 |UIP_ND6_SEND_NA   |FALSE          |Enable/disable Neighbor Advertisement sending, not needed when using RPL|
 |RPL section      |RPL_LEAF_ONLY     |TRUE           |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
+
+###Run time parameter
+**RPL Parameters**
+The dynamic RPL parameters are relevant only if the node acts as a DAG-root. If the node acts as a
+normal router or leaf the RPL parameters are taken from the broadcast DIO messages.
+The rpl_config structure is initialized in the emb6.c with the default values, shown in table 3.3.
+16
