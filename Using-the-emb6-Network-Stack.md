@@ -99,15 +99,15 @@ cases. Table 3.1 shows the most important parameters.
 |                 |UIP_CONF_UDP_CONNS  |4              |number of concurrent UDP connections|
 |                 |UIP_CONF_TCP        |FALSE          |Define using TCP, do not change|
 |Network Layer    |UIP_CONF_IPV6       |TRUE           |Define IPv6 as based protocol|
-|                 |UIP_CONF_ICMP6      |TRUE| |
-|                 |UIP_CONF_ROUTER     |TRUE| |
-|                 |NBR_TABLE_CONF _MAX_NEIGHBORS|TRUE|10|
-|                 |UIP_CONF_MAX_ROUTES |10| |
-|                 |UIP_CONF_DS6_ADDR_NBU|3| |
-|                 |UIP_CONF_DS6_LL_NUD |TRUE| |
-|                 |SICSLOWPAN_CONF_ACK_ALL|TRUE | |
-|                 |SICSLOWPAN_CONF_FRAG        |TRUE| |
-|                 |SICSLOWPAN_CONF_MAXAGE      |3| |
-|                 |SICSLOWPAN_CONF _COMPRESSION |SICSLOWPAN _COMPRESSION_HC06| |
-|                 |UIP_CONF_BUFFER_SIZE        |240 | |
+|                 |UIP_CONF_ICMP6      |TRUE|Define using of ICMP6|
+|                 |UIP_CONF_ROUTER     |TRUE|Define router functionality|
+|                 |NBR_TABLE_CONF _MAX_NEIGHBORS|10|Number of entries in the neighbour table|
+|                 |UIP_CONF_MAX_ROUTES |10|Number of entries in the routing table|
+|                 |UIP_CONF_DS6_ADDR_NBU|3|Unicast address list|
+|                 |UIP_CONF_DS6_LL_NUD |TRUE|Should we use link layer acks in NUD|
+|                 |SICSLOWPAN_CONF_ACK_ALL|TRUE |Force acknowledge from sender|
+|                 |SICSLOWPAN_CONF_FRAG        |TRUE|Support of 6lowpan fragmentation|
+|                 |SICSLOWPAN_CONF_MAXAGE      |3|Most browsers reissue GETs after 3 seconds which stops frag reassembly, longer MAXAGE does no good|
+|                 |SICSLOWPAN_CONF _COMPRESSION |SICSLOWPAN _COMPRESSION_HC06|6LoWPAN Header compression|
+|                 |UIP_CONF_BUFFER_SIZE        |240 |Default uip_aligned_buf and sicslowpan_aligned_buf|
 |                 | | | |
