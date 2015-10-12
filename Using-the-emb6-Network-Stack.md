@@ -98,3 +98,15 @@ cases. Table 3.1 shows the most important parameters.
 |Transport Layer  |UIP_CONF_UDP        |FALSE          |Define using UDP|
 |                 |UIP_CONF_UDP_CONNS  |4              |number of concurrent UDP connections|
 |                 |UIP_CONF_TCP        |FALSE          |Define using TCP, do not change|
+|Network Layer    |UIP_CONF_IPV6       |TRUE           |Define IPv6 as based protocol|
+|                 |UIP_CONF_ICMP6      | | |
+|                 |UIP_CONF_ROUTER     | | |
+|                 |NBR_TABLE_CONF _MAX_NEIGHBORS| | |
+|                 |UIP_CONF _MAX_ROUTES | | |
+|                 |UIP_CONF _DS6_ADDR_NBU| | |
+|                 |UIP_CONF _DS6_LL_NUD | | |
+|                 |SICSLOWPAN _CONF_ACK_ALL| | |
+|                 |SICSLOWPAN _CONF_FRAG| | |
+|                 |SICSLOWPAN _CONF_MAXAGE| | |
+|                 |SICSLOWPAN _CONF_COMPRESSION | | |
+|                 | | | |
