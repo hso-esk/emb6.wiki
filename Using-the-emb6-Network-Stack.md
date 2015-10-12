@@ -91,8 +91,10 @@ The emb6_conf.h contains the compile time parameters. These parameters cover con
 cessor instructions. With them, it is possible to configure the stack for individual device specific use
 cases. Table 3.1 shows the most important parameters.
 
-|Section          |Parameter      |Default Value  |Description    |
-|-----------------|---------------|---------------|---------------|
-|Application Layer|EMB_USE_DAGROOT|FALSE          |If TRUE node act as DAG root|
+|Section          |Parameter           |Default Value  |Description    |
+|-----------------|--------------------|---------------|---------------|
+|Application Layer|EMB_USE_DAGROOT     |FALSE          |If TRUE node act as DAG root|
 |                 |NETWORK_PREFIX_DODAG|0xaaaa, 0x0000, 0x0000, 0x0000|IPv6 network prefix for dag root|
-|Transport Layer  |UIP_CONF_UDP   |FALSE          |Define using UDP|
+|Transport Layer  |UIP_CONF_UDP        |FALSE          |Define using UDP|
+|                 |UIP_CONF_UDP_CONNS  |4              |number of concurrent UDP connections|
+|                 |UIP_CONF_TCP        |FALSE          |Define using TCP, do not change|
