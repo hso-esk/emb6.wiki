@@ -147,7 +147,7 @@ The rpl_config structure is initialized in the emb6.c with the default values, s
 |               |default_route _lifetime_unit|0xffff |Default route lifetime unit. This is the granularity of time used in RPL lifetime values, in seconds|
 |               |default_route _lifetime|0xff        |Default route lifetime as a multiple of the lifetime unit|
 
-**The MAC and PHY parameters**
+**The MAC and PHY parameters**  
 Within this structure, initialized in the emb6.c, the initial RF-Transceiver settings are configured. By
 default the receive sensitivity and transmit power is set to maximum. The MAC address and PAN-ID are
 set to fixed values. These parameters can be changed during the initialization process. It is also possible
