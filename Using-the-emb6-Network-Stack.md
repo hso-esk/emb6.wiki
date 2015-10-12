@@ -99,15 +99,15 @@ cases. Table 3.1 shows the most important parameters.
 |                 |UIP_CONF_UDP_CONNS  |4              |number of concurrent UDP connections|
 |                 |UIP_CONF_TCP        |FALSE          |Define using TCP, do not change|
 |Network Layer    |UIP_CONF_IPV6       |TRUE           |Define IPv6 as based protocol|
-|                 |UIP_CONF_ICMP6      | | |
-|                 |UIP_CONF_ROUTER     | | |
-|                 |NBR_TABLE_CONF _MAX_NEIGHBORS| | |
-|                 |UIP_CONF_MAX_ROUTES | | |
-|                 |UIP_CONF_DS6_ADDR_NBU| | |
-|                 |UIP_CONF_DS6_LL_NUD | | |
-|                 |SICSLOWPAN_CONF_ACK_ALL| | |
-|                 |SICSLOWPAN_CONF_FRAG        | | |
-|                 |SICSLOWPAN_CONF_MAXAGE      | | |
-|                 |SICSLOWPAN_CONF _COMPRESSION | | |
-|                 |UIP_CONF_BUFFER_SIZE        | | |
+|                 |UIP_CONF_ICMP6      |TRUE| |
+|                 |UIP_CONF_ROUTER     |TRUE| |
+|                 |NBR_TABLE_CONF _MAX_NEIGHBORS|TRUE|10|
+|                 |UIP_CONF_MAX_ROUTES |10| |
+|                 |UIP_CONF_DS6_ADDR_NBU|3| |
+|                 |UIP_CONF_DS6_LL_NUD |TRUE| |
+|                 |SICSLOWPAN_CONF_ACK_ALL|TRUE | |
+|                 |SICSLOWPAN_CONF_FRAG        |TRUE| |
+|                 |SICSLOWPAN_CONF_MAXAGE      |3| |
+|                 |SICSLOWPAN_CONF _COMPRESSION |SICSLOWPAN_COMPRES -SION_HC06 | |
+|                 |UIP_CONF_BUFFER_SIZE        |240 | |
 |                 | | | |
