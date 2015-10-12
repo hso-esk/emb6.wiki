@@ -101,12 +101,12 @@ cases. Table 3.1 shows the most important parameters.
 |Network Layer    |UIP_CONF_IPV6       |TRUE           |Define IPv6 as based protocol|
 |                 |UIP_CONF_ICMP6      | | |
 |                 |UIP_CONF_ROUTER     | | |
-|                 |NBR_TABLE_CONF _MAX_NEIGHBORS| | |
-|                 |UIP_CONF _MAX_ROUTES | | |
-|                 |UIP_CONF _DS6_ADDR_NBU| | |
-|                 |UIP_CONF _DS6_LL_NUD | | |
-|                 |SICSLOWPAN _CONF_ACK_ALL| | |
-|                 |SICSLOWPAN _CONF_FRAG| | |
-|                 |SICSLOWPAN _CONF_MAXAGE| | |
-|                 |SICSLOWPAN _CONF_COMPRESSION | | |
+|                 |NBR_TABLE_CONF_MAX_NEIGHBORS| | |
+|                 |UIP_CONF_MAX_ROUTES | | |
+|                 |UIP_CONF_DS6_ADDR_NBU| | |
+|                 |UIP_CONF_DS6_LL_NUD | | |
+|                 |SICSLOWPAN_CONF_ACK_ALL| | |
+|                 |SICSLOWPAN_CONF_FRAG| | |
+|                 |SICSLOWPAN_CONF_MAXAGE| | |
+|                 |SICSLOWPAN_CONF_COMPRESSION | | |
 |                 | | | |
