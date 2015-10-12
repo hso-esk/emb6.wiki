@@ -103,7 +103,7 @@ cases. Table 3.1 shows the most important parameters.
 |                 |UIP_CONF_ROUTER     |TRUE           |Define router functionality|
 |                 |NBR_TABLE_CONF _MAX_NEIGHBORS|10    |Number of entries in the neighbour table|
 |                 |UIP_CONF_MAX_ROUTES |10             |Number of entries in the routing table|
-|                 |UIP_CONF_DS6_ADDR_NBU|3             |Unicast address list|
+|                 |UIP_CONF_DS6_ADDR _NBU|3            |Unicast address list|
 |                 |UIP_CONF_DS6_LL_NUD |TRUE           |Should we use link layer acks in NUD|
 |                 |SICSLOWPAN_CONF _ACK_ALL|TRUE       |Force acknowledge from sender|
 |                 |SICSLOWPAN_CONF _FRAG|TRUE          |Support of 6lowpan fragmentation|
