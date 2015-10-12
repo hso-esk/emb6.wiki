@@ -117,3 +117,17 @@ cases. Table 3.1 shows the most important parameters.
 |                 |RPL_CONF_STATS      |FALSE          |Enable/Disable RPL statistics|
 |                 |RPL_CONF_DAO_LATENCY|bsp_get(E_BSP_GET_TRES)|Set board depended latency|
 |                 |RPL_CONF_DAG_MC     |RPL_DAG_MC_ETX |Routing metric|
+
+###Reduced Function Device (RFD)
+There are several parameters to set up a reduced function device, for the example in chapter 2.2 the
+parameters shown in table 3.2 are set.
+
+|Section          |Parameter           |Default Value  |Description    |
+|-----------------|--------------------|---------------|---------------|
+|Transport Layer  |UIP_CONF_UDP_CONNS  |2              |Number of concurrent UDP connections    |
+|Network Layer    |NBR_TABLE_CONF_MAX _NEIGHBORS|5     |number of entries in the neighbour table|
+|                 |UIP_CONF_MAX_ROUTES |5              |Number of entries in the routing table  |
+|                 |UIP_CONF_BUFFER_SIZE|130            |Default uip_aligned_buf and sicslowpan_aligned_buf|
+|Neighbor Discovery Configuration|UIP_ND6_SEND_RA|FALSE|Enable/disable router advertisement sending, not needed when using RPL|
+|                 |UIP_ND6_SEND_NA     |FALSE|enable/disable Neighbor Advertisement sending, not needed when using RPL|
+|RPL section      |RPL_LEAF_ONLY       |TRUE |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
