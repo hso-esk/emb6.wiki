@@ -118,7 +118,7 @@ cases. Table 3.1 shows the most important parameters.
 |                 |UIP_CONF_BUFFER_SIZE|240            |Default uip_aligned_buf and sicslowpan_aligned_buf|
 
 |Section          |Parameter           |Default Value  |Description    |
-|-----------------|--------------------|---------------|:--------------------------:|
+|-----------------|--------------------|---------------|---------------|
 |RPL Section      |RPL_LEAF_ONLY       |FALSE          |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device) |
 |                 |UIP_CONF_IPV6_RPL   |TRUE           |Enable/Disable RPL|
 |                 |RPL_CONF_STATS      |FALSE          |Enable/Disable RPL statistics|
