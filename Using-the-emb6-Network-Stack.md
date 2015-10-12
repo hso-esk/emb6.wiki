@@ -110,11 +110,9 @@ cases. Table 3.1 shows the most important parameters.
 |                 |SICSLOWPAN_CONF _MAXAGE|3           |Most browsers reissue GETs after 3 seconds which stops frag reassembly, longer MAXAGE does no good|
 |                 |SICSLOWPAN_CONF _COMPRESSION|SICSLOWPAN _COMPRESSION_HC06|6LoWPAN Header compression|
 |                 |UIP_CONF_BUFFER_SIZE|240            |Default uip_aligned_buf and sicslowpan_aligned_buf|
-
 |Neighbor Discovery Config|UIP_ND6_SEND_RA|FALSE|enable/disable Router Advertisement sending, not needed when using RPL|
 |                 |UIP_ND6_SEND_NA|FALSE|enable/disable Neighbor Advertisement sending, not needed when using RPL|
-
-|RPL Section      |RPL_LEAF_ONLY       |FALSE          |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device) |
+|RPL Section      |RPL_LEAF_ONLY       |FALSE          |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
 |                 |UIP_CONF_IPV6_RPL   |TRUE           |Enable/Disable RPL|
 |                 |RPL_CONF_STATS      |FALSE          |Enable/Disable RPL statistics|
 |                 |RPL_CONF_DAO_LATENCY|bsp_get(E_BSP_GET_TRES)|Set board depended latency|
