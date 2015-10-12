@@ -161,3 +161,8 @@ All the MAC and PHY parameters are shown in Tab. 3.4.
 |               |init_power        |11               |Initial transmit power in dBm  |
 |               |init_sensitivity  |-100             |Initial receive sensitivity dBm|
 |               |modulation        |MODULATION _QPSK100|RF modulation type, possible values: MODULATION_QPSK100, MODULATION_BPSK20|
+
+###Board configuration
+"Board" represents always a complete embedded device with connected and used periphery. Transceiver
+and other target board specific configurations and parameters can be found in the board_conf.h. This
+file contains e.g. the pinning of LEDs and RF-Transceiver.
