@@ -101,17 +101,17 @@ cases. Table 3.1 shows the most important parameters.
 |Network Layer    |UIP_CONF_IPV6     |TRUE           |Define IPv6 as based protocol|
 |                 |UIP_CONF_ICMP6    |TRUE           |Define using of ICMP6|
 |                 |UIP_CONF_ROUTER   |TRUE           |Define router functionality|
-|                 |NBR_TABLE_CONF _MAX_NEIGHBORS|10    |Number of entries in the neighbour table|
-|                 |UIP_CONF_MAX _ROUTES|10             |Number of entries in the routing table|
-|                 |UIP_CONF_DS6 _ADDR_NBU|3            |Unicast address list|
-|                 |UIP_CONF_DS6 _LL_NUD|TRUE           |Should we use link layer acks in NUD|
-|                 |SICSLOWPAN_CONF _ACK_ALL|TRUE       |Force acknowledge from sender|
-|                 |SICSLOWPAN_CONF _FRAG|TRUE          |Support of 6lowpan fragmentation|
-|                 |SICSLOWPAN_CONF _MAXAGE|3           |Most browsers reissue GETs after 3 seconds which stops frag reassembly, longer MAXAGE does no good|
+|                 |NBR_TABLE_CONF _MAX_NEIGHBORS|10  |Number of entries in the neighbour table|
+|                 |UIP_CONF_MAX _ROUTES|10           |Number of entries in the routing table|
+|                 |UIP_CONF_DS6 _ADDR_NBU|3          |Unicast address list|
+|                 |UIP_CONF_DS6 _LL_NUD|TRUE         |Should we use link layer acks in NUD|
+|                 |SICSLOWPAN_CONF _ACK_ALL|TRUE     |Force acknowledge from sender|
+|                 |SICSLOWPAN_CONF _FRAG|TRUE        |Support of 6lowpan fragmentation|
+|                 |SICSLOWPAN_CONF _MAXAGE|3         |Most browsers reissue GETs after 3 seconds which stops frag reassembly, longer MAXAGE does no good|
 |                 |SICSLOWPAN_CONF _COMPRESSION|SICSLOWPAN _COMPRESSION_HC06|6LoWPAN Header compression|
-|                 |UIP_CONF_BUFFER _SIZE|240            |Default uip_aligned_buf and sicslowpan_aligned_buf|
-|Neighbor Discovery Config|UIP_ND6_SEND_RA|FALSE|enable/disable Router Advertisement sending, not needed when using RPL|
-|                 |UIP_ND6_SEND_NA   |FALSE|enable/disable Neighbor Advertisement sending, not needed when using RPL|
+|                 |UIP_CONF_BUFFER _SIZE|240         |Default uip_aligned_buf and sicslowpan_aligned_buf|
+|Neighbor Discovery Config|UIP_ND6_SEND_RA|FALSE     |enable/disable Router Advertisement sending, not needed when using RPL|
+|                 |UIP_ND6_SEND_NA   |FALSE          |enable/disable Neighbor Advertisement sending, not needed when using RPL|
 |RPL Section      |RPL_LEAF_ONLY     |FALSE          |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
 |                 |UIP_CONF_IPV6_RPL |TRUE           |Enable/Disable RPL|
 |                 |RPL_CONF_STATS    |FALSE          |Enable/Disable RPL statistics|
@@ -125,9 +125,9 @@ parameters shown in table 3.2 are set.
 |Section          |Parameter         |Default Value  |Description    |
 |-----------------|------------------|---------------|---------------|
 |Transport Layer  |UIP_CONF_UDP_CONNS|2              |Number of concurrent UDP connections    |
-|Network Layer    |NBR_TABLE_CONF_MAX _NEIGHBORS|5     |number of entries in the neighbour table|
-|                 |UIP_CONF_MAX _ROUTES|5              |Number of entries in the routing table  |
-|                 |UIP_CONF_BUFFER _SIZE|130            |Default uip_aligned_buf and sicslowpan_aligned_buf|
+|Network Layer    |NBR_TABLE_CONF_MAX _NEIGHBORS|5   |number of entries in the neighbour table|
+|                 |UIP_CONF_MAX _ROUTES|5            |Number of entries in the routing table  |
+|                 |UIP_CONF_BUFFER _SIZE|130         |Default uip_aligned_buf and sicslowpan_aligned_buf|
 |Neighbor Discovery Configuration|UIP_ND6_SEND_RA|FALSE|Enable/disable router advertisement sending, not needed when using RPL|
-|                 |UIP_ND6_SEND_NA   |FALSE|enable/disable Neighbor Advertisement sending, not needed when using RPL|
-|RPL section      |RPL_LEAF_ONLY       |TRUE |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
+|                 |UIP_ND6_SEND_NA   |FALSE          |Enable/disable Neighbor Advertisement sending, not needed when using RPL|
+|RPL section      |RPL_LEAF_ONLY     |TRUE           |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
