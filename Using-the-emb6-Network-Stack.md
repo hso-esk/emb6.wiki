@@ -79,7 +79,7 @@ The structure of the emb6 repository is shown in Figure 3.1.
 The stack is controlled and configured by two central files.
 * emb6_conf.h: contains all compile time parameters.
 * emb6.h: contains the definitions and declarations of structures with function pointers to access the
-specific layer functions.
+specific layer functions.  
 The emb6 network stack makes use of a global structure called netstack which is defined and declared in
 the emb6.h. (cf. chapter 2.5). The netstack-structure contains a pointer to each layer structure which
 contains likewise function pointers to each accessible function of the layer. Over this the layer specific
