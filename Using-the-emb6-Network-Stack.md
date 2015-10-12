@@ -73,4 +73,4 @@ The structure of the emb6 repository is shown in Figure 3.1.
 |   `-- target.h
 |-- tools
 `-- utils
-´´´
+```
