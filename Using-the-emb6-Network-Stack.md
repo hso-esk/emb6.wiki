@@ -85,3 +85,13 @@ the emb6.h. (cf. chapter 2.5). The netstack-structure contains a pointer to each
 contains likewise function pointers to each accessible function of the layer. Over this the layer specific
 functions for initializing and packet processing can be used. The layer specific structures are also defined
 and declared in the emb6.h, initialization is done in the specific source file of the layer.
+
+###Compile time parameter
+The emb6_conf.h contains the compile time parameters. These parameters cover constants and prepro-
+cessor instructions. With them, it is possible to configure the stack for individual device specific use
+cases. Table 3.1 shows the most important parameters.
+
+|Section          |Parameter      |Default Value  |Description    |
+|-----------------|---------------|---------------|---------------|
+|Application Layer|EMB_USE_DAGROOT|FALSE          |If TRUE node act as DAG root|
+|                 |NETWORK_PREFIX_DODAG|0xaaaa,   |IPv6 network prex for dag root|
