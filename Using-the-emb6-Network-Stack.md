@@ -91,43 +91,43 @@ The emb6_conf.h contains the compile time parameters. These parameters cover con
 cessor instructions. With them, it is possible to configure the stack for individual device specific use
 cases. Table 3.1 shows the most important parameters.
 
-|Section          |Parameter           |Default Value  |Description    |
-|-----------------|--------------------|---------------|---------------|
-|Application Layer|EMB_USE_DAGROOT     |FALSE          |If TRUE node act as DAG root|
-|                 |NETWORK_PREFIX_DODAG|0xaaaa, 0x0000, 0x0000, 0x0000|IPv6 network prefix for dag root|
-|Transport Layer  |UIP_CONF_UDP        |FALSE          |Define using UDP|
-|                 |UIP_CONF_UDP_CONNS  |4              |number of concurrent UDP connections|
-|                 |UIP_CONF_TCP        |FALSE          |Define using TCP, do not change|
-|Network Layer    |UIP_CONF_IPV6       |TRUE           |Define IPv6 as based protocol|
-|                 |UIP_CONF_ICMP6      |TRUE           |Define using of ICMP6|
-|                 |UIP_CONF_ROUTER     |TRUE           |Define router functionality|
+|Section          |Parameter         |Default Value  |Description    |
+|-----------------|------------------|---------------|---------------|
+|Application Layer|EMB_USE_DAGROOT   |FALSE          |If TRUE node act as DAG root|
+|                 |NETWORK_PREFIX _DODAG|0xaaaa, 0x0000, 0x0000, 0x0000|IPv6 network prefix for dag root|
+|Transport Layer  |UIP_CONF_UDP      |FALSE          |Define using UDP|
+|                 |UIP_CONF_UDP_CONNS|4              |number of concurrent UDP connections|
+|                 |UIP_CONF_TCP      |FALSE          |Define using TCP, do not change|
+|Network Layer    |UIP_CONF_IPV6     |TRUE           |Define IPv6 as based protocol|
+|                 |UIP_CONF_ICMP6    |TRUE           |Define using of ICMP6|
+|                 |UIP_CONF_ROUTER   |TRUE           |Define router functionality|
 |                 |NBR_TABLE_CONF _MAX_NEIGHBORS|10    |Number of entries in the neighbour table|
-|                 |UIP_CONF_MAX_ROUTES |10             |Number of entries in the routing table|
-|                 |UIP_CONF_DS6_ADDR _NBU|3            |Unicast address list|
-|                 |UIP_CONF_DS6_LL_NUD |TRUE           |Should we use link layer acks in NUD|
+|                 |UIP_CONF_MAX _ROUTES|10             |Number of entries in the routing table|
+|                 |UIP_CONF_DS6 _ADDR_NBU|3            |Unicast address list|
+|                 |UIP_CONF_DS6 _LL_NUD|TRUE           |Should we use link layer acks in NUD|
 |                 |SICSLOWPAN_CONF _ACK_ALL|TRUE       |Force acknowledge from sender|
 |                 |SICSLOWPAN_CONF _FRAG|TRUE          |Support of 6lowpan fragmentation|
 |                 |SICSLOWPAN_CONF _MAXAGE|3           |Most browsers reissue GETs after 3 seconds which stops frag reassembly, longer MAXAGE does no good|
 |                 |SICSLOWPAN_CONF _COMPRESSION|SICSLOWPAN _COMPRESSION_HC06|6LoWPAN Header compression|
-|                 |UIP_CONF_BUFFER_SIZE|240            |Default uip_aligned_buf and sicslowpan_aligned_buf|
+|                 |UIP_CONF_BUFFER _SIZE|240            |Default uip_aligned_buf and sicslowpan_aligned_buf|
 |Neighbor Discovery Config|UIP_ND6_SEND_RA|FALSE|enable/disable Router Advertisement sending, not needed when using RPL|
-|                 |UIP_ND6_SEND_NA|FALSE|enable/disable Neighbor Advertisement sending, not needed when using RPL|
-|RPL Section      |RPL_LEAF_ONLY       |FALSE          |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
-|                 |UIP_CONF_IPV6_RPL   |TRUE           |Enable/Disable RPL|
-|                 |RPL_CONF_STATS      |FALSE          |Enable/Disable RPL statistics|
-|                 |RPL_CONF_DAO_LATENCY|bsp_get(E_BSP_GET_TRES)|Set board depended latency|
-|                 |RPL_CONF_DAG_MC     |RPL_DAG_MC_ETX |Routing metric|
+|                 |UIP_ND6_SEND_NA   |FALSE|enable/disable Neighbor Advertisement sending, not needed when using RPL|
+|RPL Section      |RPL_LEAF_ONLY     |FALSE          |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
+|                 |UIP_CONF_IPV6_RPL |TRUE           |Enable/Disable RPL|
+|                 |RPL_CONF_STATS    |FALSE          |Enable/Disable RPL statistics|
+|                 |RPL_CONF_DAO _LATENCY|bsp_get(E_BSP_GET_TRES)|Set board depended latency|
+|                 |RPL_CONF_DAG_MC   |RPL_DAG_MC_ETX |Routing metric|
 
 ###Reduced Function Device (RFD)
 There are several parameters to set up a reduced function device, for the example in chapter 2.2 the
 parameters shown in table 3.2 are set.
 
-|Section          |Parameter           |Default Value  |Description    |
-|-----------------|--------------------|---------------|---------------|
-|Transport Layer  |UIP_CONF_UDP_CONNS  |2              |Number of concurrent UDP connections    |
+|Section          |Parameter         |Default Value  |Description    |
+|-----------------|------------------|---------------|---------------|
+|Transport Layer  |UIP_CONF_UDP_CONNS|2              |Number of concurrent UDP connections    |
 |Network Layer    |NBR_TABLE_CONF_MAX _NEIGHBORS|5     |number of entries in the neighbour table|
-|                 |UIP_CONF_MAX_ROUTES |5              |Number of entries in the routing table  |
-|                 |UIP_CONF_BUFFER_SIZE|130            |Default uip_aligned_buf and sicslowpan_aligned_buf|
+|                 |UIP_CONF_MAX _ROUTES|5              |Number of entries in the routing table  |
+|                 |UIP_CONF_BUFFER _SIZE|130            |Default uip_aligned_buf and sicslowpan_aligned_buf|
 |Neighbor Discovery Configuration|UIP_ND6_SEND_RA|FALSE|Enable/disable router advertisement sending, not needed when using RPL|
-|                 |UIP_ND6_SEND_NA     |FALSE|enable/disable Neighbor Advertisement sending, not needed when using RPL|
+|                 |UIP_ND6_SEND_NA   |FALSE|enable/disable Neighbor Advertisement sending, not needed when using RPL|
 |RPL section      |RPL_LEAF_ONLY       |TRUE |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
