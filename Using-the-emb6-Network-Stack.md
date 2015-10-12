@@ -95,9 +95,15 @@ cases. Table 3.1 shows the most important parameters.
 |-----------------|--------------------|---------------|:--------------------------:|
 |Application Layer|EMB_USE_DAGROOT     |FALSE          |If TRUE node act as DAG root|
 |                 |NETWORK_PREFIX_DODAG|0xaaaa, 0x0000, 0x0000, 0x0000|IPv6 network prefix for dag root|
+
+|Section          |Parameter           |Default Value  |Description    |
+|-----------------|--------------------|---------------|:--------------------------:|
 |Transport Layer  |UIP_CONF_UDP        |FALSE          |Define using UDP|
 |                 |UIP_CONF_UDP_CONNS  |4              |number of concurrent UDP connections|
 |                 |UIP_CONF_TCP        |FALSE          |Define using TCP, do not change|
+
+|Section          |Parameter           |Default Value  |Description    |
+|-----------------|--------------------|---------------|:--------------------------:|
 |Network Layer    |UIP_CONF_IPV6       |TRUE           |Define IPv6 as based protocol|
 |                 |UIP_CONF_ICMP6      |TRUE           |Define using of ICMP6|
 |                 |UIP_CONF_ROUTER     |TRUE           |Define router functionality|
@@ -110,6 +116,9 @@ cases. Table 3.1 shows the most important parameters.
 |                 |SICSLOWPAN_CONF_MAXAGE|3            |Most browsers reissue GETs after 3 seconds which stops frag reassembly, longer MAXAGE does no good |
 |                 |SICSLOWPAN_CONF _COMPRESSION|SICSLOWPAN _COMPRESSION_HC06|6LoWPAN Header compression|
 |                 |UIP_CONF_BUFFER_SIZE|240            |Default uip_aligned_buf and sicslowpan_aligned_buf|
+
+|Section          |Parameter           |Default Value  |Description    |
+|-----------------|--------------------|---------------|:--------------------------:|
 |RPL Section      |RPL_LEAF_ONLY       |FALSE          |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device) |
 |                 |UIP_CONF_IPV6_RPL   |TRUE           |Enable/Disable RPL|
 |                 |RPL_CONF_STATS      |FALSE          |Enable/Disable RPL statistics|
