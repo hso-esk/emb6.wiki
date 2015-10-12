@@ -16,7 +16,7 @@ Figure 3.2.
 // set initial stack parameters
 loc_initialConfig();
 // set up stack configuration
-if (!loc_demoAppsConf(&st_netstack ) ) {
+if (!loc_demoAppsConf(&st_netstack)) {
     return 0;
 }
 // initialize layers
