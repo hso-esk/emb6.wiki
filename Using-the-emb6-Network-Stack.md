@@ -133,8 +133,16 @@ parameters shown in table 3.2 are set.
 |RPL section      |RPL_LEAF_ONLY     |TRUE           |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
 
 ###Run time parameter
-**RPL Parameters**
+**RPL Parameters**  
 The dynamic RPL parameters are relevant only if the node acts as a DAG-root. If the node acts as a
 normal router or leaf the RPL parameters are taken from the broadcast DIO messages.
 The rpl_config structure is initialized in the emb6.c with the default values, shown in table 3.3.
-16
+
+|Structure      |Element           |Default Value    |Description    |
+|---------------|------------------|-----------------|---------------|
+|s_rpl_conf_t rpl_config|DIO_interval_min|8          |The RPL-DIO interval (n) represents 2n ms|
+|               |DIO_interval _doublings|12          |Maximum amount of timer doublings|
+|               |default _instance |0x1e             |This value decides which DAG instance we should participate in by default|
+|               |init_link _metric |2                |Initial metric attributed to a link when the ETX is unknown|
+|               |default_route _lifetime_unit|0xffff |Default route lifetime unit. This is the granularity of time used in RPL lifetime values, in seconds|
+|               |default_route _lifetime|0xff        |Default route lifetime as a multiple of the lifetime unit|
