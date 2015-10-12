@@ -1,6 +1,5 @@
-##Using the emb6 Network Stack
-###Introduction
+##Introduction
 This chapter describes the steps to make use of the emb6 - embedded IPv6 network stack. The parameters
 are listed and the initialization and configuration steps are shown.
-###Repository
+##Repository
 The structure of the emb6 repository is shown in Figure 3.1.
