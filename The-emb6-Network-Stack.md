@@ -111,7 +111,7 @@ to a structure with functions provided by the layer. With the pointers the layer
 for initializing and packet processing are used. The type denition of the netstack structure gives an
 overview of the layer structures, cf. Listing 2.1.  
 
-```
+```cc
 typedef struct netstack {
     const struct netstack_headerCompression*    hc;  
     const struct netstack_highMac*              hmac;  
