@@ -5,3 +5,72 @@ are listed and the initialization and configuration steps are shown.
 The structure of the emb6 repository is shown in Figure 3.1.
 ![6lowpan_stack](https://raw.github.com/hso-esk/_meta/master/6lowpan_stack.png)
 ##File and Folder structure
+```
+.
+|-- SConsTargets
+|-- SConscript
+|-- SConstruct
+|-- bin
+|-- build
+|-- demo
+|   |-- aptb
+|   |   |-- client
+|   |   `-- server
+|   |-- coap
+|   |   |-- client
+|   |   `-- server
+|   |-- demo_main.c
+|   |-- extif
+|   |-- sniffer
+|   |-- udp_alive
+|   `-- x86
+|       |-- client
+|       `-- server
+|-- doc
+|   |-- doxygen
+|   `-- pdf
+|-- emb6
+|   |-- SConscript
+|   |-- emb6.c
+|   |-- emb6.h
+|   |-- emb6_conf.h
+|   |-- inc
+|   |   |-- apl
+|   |   |-- mac
+|   |   |-- net
+|   |   `-- tport
+|   `-- src
+|       |-- apl
+|       |-- mac
+|       |-- net
+|       `-- tport
+|-- target
+|   |-- arch
+|   |   |-- arm
+|   |   |-- avr
+|   |   `-- x86
+|   |-- bsp
+|   |   |-- atany900
+|   |   |-- atany900_basic
+|   |   |-- atany900_pro3
+|   |   |-- atany900_pro5
+|   |   |-- bsp.c
+|   |   |-- efm32stk3600
+|   |   |-- samd20xpro_rf212
+|   |   |-- samd20xpro_rf212b
+|   |   `-- x86
+|   |-- if
+|   |   |-- at86rf212
+|   |   |-- at86rf212b
+|   |   |-- at86rf230
+|   |   `-- native
+|   |-- mcu
+|   |   |-- atmega1281
+|   |   |-- efm32lg990f256
+|   |   |-- linux
+|   |   |-- samd20
+|   |   `-- samd21
+|   `-- target.h
+|-- tools
+`-- utils
+´´´
