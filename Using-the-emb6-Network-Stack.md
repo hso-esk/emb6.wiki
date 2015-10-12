@@ -108,7 +108,7 @@ cases. Table 3.1 shows the most important parameters.
 |                 |SICSLOWPAN_CONF _ACK_ALL|TRUE     |Force acknowledge from sender|
 |                 |SICSLOWPAN_CONF _FRAG|TRUE        |Support of 6lowpan fragmentation|
 |                 |SICSLOWPAN_CONF _MAXAGE|3         |Most browsers reissue GETs after 3 seconds which stops frag reassembly, longer MAXAGE does no good|
-|                 |SICSLOWPAN_CONF _COMPRESSION|SICS LOWPAN _COMPRESSION _HC06|6LoWPAN Header compression|
+|                 |SICSLOWPAN_CONF _COMPRESSION|SICSLOWPAN _COMPRESSION _HC06|6LoWPAN Header compression|
 |                 |UIP_CONF_BUFFER _SIZE|240         |Default uip_aligned_buf and sicslowpan_aligned_buf|
 |Neighbor Discovery Config|UIP_ND6_SEND_RA|FALSE     |enable/disable Router Advertisement sending, not needed when using RPL|
 |                 |UIP_ND6_SEND_NA   |FALSE          |enable/disable Neighbor Advertisement sending, not needed when using RPL|
