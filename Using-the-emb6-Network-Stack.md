@@ -106,8 +106,12 @@ cases. Table 3.1 shows the most important parameters.
 |                 |UIP_CONF_DS6_ADDR_NBU|3|Unicast address list|
 |                 |UIP_CONF_DS6_LL_NUD |TRUE|Should we use link layer acks in NUD|
 |                 |SICSLOWPAN_CONF_ACK_ALL|TRUE |Force acknowledge from sender|
-|                 |SICSLOWPAN_CONF_FRAG        |TRUE|Support of 6lowpan fragmentation|
-|                 |SICSLOWPAN_CONF_MAXAGE      |3|Most browsers reissue GETs after 3 seconds which stops frag reassembly, longer MAXAGE does no good|
+|                 |SICSLOWPAN_CONF_FRAG|TRUE|Support of 6lowpan fragmentation|
+|                 |SICSLOWPAN_CONF_MAXAGE|3|Most browsers reissue GETs after 3 seconds which stops frag reassembly, longer MAXAGE does no good |
 |                 |SICSLOWPAN_CONF _COMPRESSION |SICSLOWPAN _COMPRESSION_HC06|6LoWPAN Header compression|
-|                 |UIP_CONF_BUFFER_SIZE        |240 |Default uip_aligned_buf and sicslowpan_aligned_buf|
-|                 | | | |
+|                 |UIP_CONF_BUFFER_SIZE|240|Default uip_aligned_buf and sicslowpan_aligned_buf|
+|RPL Section      |RPL_LEAF_ONLY       |FALSE|This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device) |
+|                 |UIP_CONF_IPV6_RPL   |TRUE|Enable/Disable RPL|
+|                 |RPL_CONF_STATS      |FALSE|Enable/Disable RPL statistics|
+|                 |RPL_CONF_DAO_LATENCY|bsp_get(E_BSP_GET_TRES)|Set board depended latency|
+|                 |RPL_CONF_DAG_MC     |RPL_DAG_MC_ETX|Routing metric|
