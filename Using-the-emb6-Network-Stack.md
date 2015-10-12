@@ -108,6 +108,6 @@ cases. Table 3.1 shows the most important parameters.
 |                 |SICSLOWPAN_CONF_ACK_ALL|TRUE | |
 |                 |SICSLOWPAN_CONF_FRAG        |TRUE| |
 |                 |SICSLOWPAN_CONF_MAXAGE      |3| |
-|                 |SICSLOWPAN_CONF _COMPRESSION |SICSLOWPAN_COMPRES -SION_HC06 | |
+|                 |SICSLOWPAN_CONF _COMPRESSION |SICSLOWPAN _COMPRESSION_HC06| |
 |                 |UIP_CONF_BUFFER_SIZE        |240 | |
 |                 | | | |
