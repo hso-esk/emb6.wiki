@@ -137,3 +137,4 @@ typedef struct netstack {
     const struct netstack_interface*            inif;  
 } s_ns_t;
 ```  
+Listing 2.1: global netstack struct definition
