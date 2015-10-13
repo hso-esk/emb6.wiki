@@ -28,7 +28,7 @@ if ( emb6_init(&st_netstack)) {
 }
 ```
 
-###Emb6 process
+##Emb6 process
 After successful initialization the function emb6_process(delay) is called (cf. Listing 3.3). The delay
 parameter sets an additional delay in µs. The default value is set to 500.
 Inside the emb6_process() an endless loop is performed where the emb6 event management is handled,
@@ -40,6 +40,6 @@ emb6 stack has to be used.
 // call process function with delay in µs
 emb6_process(500);
 ```
-###Using emb6-stack within an operation system
+##Using emb6-stack within an operation system
 The emb6 stack is often used in applications without an operating system. However, the use of an
 operating system is possible, when the emb6 initialization and the main are running in one task.
