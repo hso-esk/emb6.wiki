@@ -50,3 +50,20 @@ function also handles the receiving of messages from lower layers, i.e. UDP .
 |Client UDP port|__CLIENT_PORT macro|See demo_udp_cli.c|
 |Sending period|SEND_INTERVAL macro|See demo_udp_cli.c|
 
+###UDP Server
+The UDP server demo always waits for a data to receive. This demo works together with a UDP client
+demo application which is already included in this software release (cf. ch. 4.3.1). When the UDP server
+receives a random sequence number it increments the received value by one and sends it back to the
+client. Configurable parameters are described in Table 4.4.
+
+|Parameter|Configuration mechanism|Decription|
+|---------|-----------------------|----------|
+|UDP Server port|__SERVER_PORT macro|See demo_udp_srv.c|
+|Client UDP port|__CLIENT_PORT macro|See demo_udp_srv.c|
+
+##UDP Keep Alive
+This demo application provides DODAG visualization on a CETIC 6LBR router. The application sends
+UDP keep alive messages to the 6LBR border router. Sending of the keep alive messages is done peri-
+odically based on the time value configured in the SEND_INTERVAL macro. The SEND_INTERVAL
+can be found in the demo_udp_alive.c file.
+
