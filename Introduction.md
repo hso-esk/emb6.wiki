@@ -15,3 +15,4 @@ operates event driven with a scalable buffer handling for optimization on differ
 The typical field of application is in wireless sensor networks, e.g. for home automation or industrial
 environments. Some use cases in a smart home environment are shown in Figure 1.1.
 ![6LoWPAN in smart home applications](https://raw.github.com/hso-esk/_meta/master/6lowpanhomeaut.png)
+Figure 1.1: 6LoWPAN in smart home applications
