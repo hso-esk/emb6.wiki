@@ -121,6 +121,7 @@ cases. Table 3.1 shows the most important parameters.
 |                 |RPL_CONF_STATS    |FALSE          |Enable/Disable RPL statistics|
 |                 |RPL_CONF_DAO _LATENCY|bsp_get (E_BSP_GET_TRES)|Set board depended latency|
 |                 |RPL_CONF_DAG_MC   |RPL_DAG_MC_ETX |Routing metric|
+_Table 3.1: Overview Compile Time Parameter_
 
 ###Reduced Function Device (RFD)
 There are several parameters to set up a reduced function device, for the example in chapter 2.2 the
@@ -135,6 +136,7 @@ parameters shown in table 3.2 are set.
 |Neighbor Discovery Configuration|UIP_ND6_SEND_RA|FALSE|Enable/disable router advertisement sending, not needed when using RPL|
 |                 |UIP_ND6_SEND_NA   |FALSE          |Enable/disable Neighbor Advertisement sending, not needed when using RPL|
 |RPL section      |RPL_LEAF_ONLY     |TRUE           |This value decides if this node must stay as a leaf or not, leaf => RFD (reduced function device)|
+_Table 3.2: Overview RFD Parameter_
 
 ###Run time parameter
 **RPL Parameters**  
@@ -150,6 +152,7 @@ The rpl_config structure is initialized in the emb6.c with the default values, s
 |               |init_link _metric |2                |Initial metric attributed to a link when the ETX is unknown|
 |               |default_route _lifetime_unit|0xffff |Default route lifetime unit. This is the granularity of time used in RPL lifetime values, in seconds|
 |               |default_route _lifetime|0xff        |Default route lifetime as a multiple of the lifetime unit|
+_Table 3.3: Overview RPL dynamic configuration_
 
 **The MAC and PHY parameters**  
 Within this structure, initialized in the emb6.c, the initial RF-Transceiver settings are configured. By
@@ -165,6 +168,7 @@ All the MAC and PHY parameters are shown in Tab. 3.4.
 |               |init_power        |11               |Initial transmit power in dBm  |
 |               |init_sensitivity  |-100             |Initial receive sensitivity dBm|
 |               |modulation        |MODULATION _QPSK100|RF modulation type, possible values: MODULATION_QPSK100, MODULATION_BPSK20|
+_Table 3.4: Overview MAC and PHY dynamic configuration_
 
 ###Board configuration
 "Board" represents always a complete embedded device with connected and used periphery. Transceiver
