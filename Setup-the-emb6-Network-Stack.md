@@ -4,6 +4,8 @@ are listed and the initialization and configuration steps are shown.
 ##Repository
 The structure of the emb6 repository is shown in Figure 3.1.
 ![6lowpan_stack](https://raw.github.com/hso-esk/_meta/master/6lowpan_stack.png)
+_Figure 3.1: emb6 repository structure_
+
 ##File and Folder structure
 ```
 .
@@ -74,6 +76,8 @@ The structure of the emb6 repository is shown in Figure 3.1.
 |-- tools
 `-- utils
 ```
+Listing 3.1: File and Folder structure
+
 ##emb6 stack setup parameters
 ###Architecture
 The stack is controlled and configured by two central files.
