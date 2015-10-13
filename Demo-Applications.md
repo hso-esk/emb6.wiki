@@ -32,3 +32,21 @@ Table 4.2 describes the resources available in the demo and the function of each
 |res-rf_info   |Returns RSSI, Power, and Sensitivity value in dB|-|-|-|
 |res-temp      |Returns a dummy temperature value|-|-|-|
 |res-toggle    |Returns informational message|Switches ON an LED on the board (if available)|Switches OFF an LED on the board (if available)|-|
+
+##UDP Sockets
+The User Datagram Protocol (UDP) demo applications show the use of standard UDP sockets. The
+client and server demo application work together to exchange message back-and-forth.
+
+###UDP Client
+The UDP client periodically sends a sequence number that is incremented on the next use. The frequency
+of sending and the destination server address and port can be easily configured on the demo application
+(cf. Table 4.3). The _demo_udp_callback() function is called periodically to send message. This
+function also handles the receiving of messages from lower layers, i.e. UDP .
+
+|Parameter|Configuration mechanism|Decription|
+|---------|-----------------------|----------|
+|Destination Server address|SERVER_IP_ADDR macro|Composed of NET-WORK_PREFIX and SERVER_IP_ADDR_8_0 macros. See demo_udp_cli.c
+|Destination Server port|__SERVER_PORT macro|See demo_udp_cli.c|
+|Client UDP port|__CLIENT_PORT macro|See demo_udp_cli.c|
+|Sending period|SEND_INTERVAL macro|See demo_udp_cli.c|
+
