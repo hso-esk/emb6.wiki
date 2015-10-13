@@ -27,8 +27,8 @@ Table 4.2 describes the resources available in the demo and the function of each
 |Recource name |Handler decription|    |   |      |
 |--------------|------------------|----|---|------|
 |              |GET               |POST|PUT|DELETE|
-|res-led_toggle|                  |    |   |      |
-|res-push      |||||
-|res-rf_info   |||||
-|res-temp      |||||
-|res-toggle    |||||
+|res-led_toggle|Returns informational message|Toggles an LED on the board (if available)|-|-|
+|res-push      |Returns a counter value of this periodic resource|-|-|-|
+|res-rf_info   |Returns RSSI, Power, and Sensitivity value in dB|-|-|-|
+|res-temp      |Returns a dummy temperature value|-|-|-|
+|res-toggle    |Returns informational message|Switches ON an LED on the board (if available)|Switches OFF an LED on the board (if available)|-|
