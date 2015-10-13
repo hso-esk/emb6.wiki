@@ -23,7 +23,8 @@ typedef void (*restful_handl e r)(void *request, void *response, uint8_t *buffer
 ```
 
 Table 4.2 describes the resources available in the demo and the function of each CoAP handler.
-|Recource name |Handler decription|||||
+|Recource name |Handler decription|   |   |   |
+|--------------|------------------|---|---|---|
 |              |GET|POST|PUT|DELETE|
 |res-led_toggle|||||
 |res-push      |||||
