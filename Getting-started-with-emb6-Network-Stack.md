@@ -3,6 +3,7 @@ To configure the software for specific application SCons is used [ß]. With the 
 setup procedure is summarized in the flow chart in figure 3.2: 
  
 ![stack_init](https://raw.github.com/hso-esk/_meta/master/stack_init.png)
+_Figure 3.2: emb6 initialization diagram_
 
 ##Main initialization
 The initialization of mandatory parameters is done in the demo_main.c file and is ordered as follows:
@@ -27,6 +28,7 @@ if ( emb6_init(&st_netstack)) {
     }
 }
 ```
+_Listing 3.2: emb6 initialization sourcecode_
 
 ##Emb6 process
 After successful initialization the function emb6_process(delay) is called (cf. Listing 3.3). The delay
@@ -40,6 +42,8 @@ emb6 stack has to be used.
 // call process function with delay in µs
 emb6_process(500);
 ```
+_Listing 3.3: emb6 process call_
+
 ##Using emb6-stack within an operation system
 The emb6 stack is often used in applications without an operating system. However, the use of an
 operating system is possible, when the emb6 initialization and the main are running in one task.
