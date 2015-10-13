@@ -62,6 +62,7 @@ in figure 2.1. Well-defined interfaces allow easy exchange, modification or remo
 needed. Furthermore, development and maintenance efforts will be decreased.
 
 ![stack architecture](https://raw.github.com/hso-esk/_meta/master/stackarch.png)
+_Figure 2.1: Protocol Stack of emb6_
 
 Figure 2.1 shows the basic architecture of the emb6 network stack with its networking core in the middle
 of the block diagram. The Networking core handles the network related tasks, mainly the communication
