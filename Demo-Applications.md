@@ -12,7 +12,21 @@ A CoAP client sends requests to a CoAP server whenever necessary. The CoAP clien
 |Server address|SERVER_NODE() macro|see demo_coap_cli.c|
 |Server port|REMOTE_PORT macro|see demo_coap_cli.c|
 |Resource URI on the destination server|service_urls[] char array|see demo_coap_cli.c|
-|Request period|TOGGLE_INTERVAL macro|Found in demo_coap_cli.c|
+|Request period|TOGGLE_INTERVAL macro|see demo_coap_cli.c|
 
 ###CoAP Server
 A CoAP server hosts resources which can be accessed through specified methods. When the server receives a request to a specific resource, the CoAP resource engine calls the associated method handler, if available. Multiple resources are included in the CoAP server demo. The resource shall provide handlers for CoAP methods, i.e GET, POST, PUT, and DELETE. The signature of the handlers is as shown in Listing 4.1. Each resource is created in a separate file and is initialized in the CoAP resource engine when the application starts. This initialization is done using the RESOURCE(name, attributes, get_handler, post_handler, put_handler, delete_handler) macro.
+
+```cc
+//signatures of handler functions
+typedef void (*restful_handl e r)(void *request, void *response, uint8_t *buffer, uint16_t preferred_size, uint32_t *offset);
+```
+
+Table 4.2 describes the resources available in the demo and the function of each CoAP handler.
+|Recource name |Handler decription|||||
+|              |GET|POST|PUT|DELETE|
+|res-led_toggle|||||
+|res-push      |||||
+|res-rf_info   |||||
+|res-temp      |||||
+|res-toggle    |||||
