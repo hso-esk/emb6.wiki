@@ -13,6 +13,7 @@ A CoAP client sends requests to a CoAP server whenever necessary. The CoAP clien
 |Server port|REMOTE_PORT macro|see demo_coap_cli.c|
 |Resource URI on the destination server|service_urls[] char array|see demo_coap_cli.c|
 |Request period|TOGGLE_INTERVAL macro|see demo_coap_cli.c|
+_Table 4.1: CoAP client demo_
 
 ###CoAP Server
 A CoAP server hosts resources which can be accessed through specified methods. When the server receives a request to a specific resource, the CoAP resource engine calls the associated method handler, if available. Multiple resources are included in the CoAP server demo. The resource shall provide handlers for CoAP methods, i.e GET, POST, PUT, and DELETE. The signature of the handlers is as shown in Listing 4.1. Each resource is created in a separate file and is initialized in the CoAP resource engine when the application starts. This initialization is done using the RESOURCE(name, attributes, get_handler, post_handler, put_handler, delete_handler) macro.
@@ -21,6 +22,7 @@ A CoAP server hosts resources which can be accessed through specified methods. W
 //signatures of handler functions
 typedef void (*restful_handl e r)(void *request, void *response, uint8_t *buffer, uint16_t preferred_size, uint32_t *offset);
 ```
+_Listing 4.1: Resource handler function signature_
 
 Table 4.2 describes the resources available in the demo and the function of each CoAP handler.
 
@@ -32,6 +34,7 @@ Table 4.2 describes the resources available in the demo and the function of each
 |res-rf_info   |Returns RSSI, Power, and Sensitivity value in dB|-|-|-|
 |res-temp      |Returns a dummy temperature value|-|-|-|
 |res-toggle    |Returns informational message|Switches ON an LED on the board (if available)|Switches OFF an LED on the board (if available)|-|
+_Table 4.2: CoAP server demo resources_
 
 ##UDP Sockets
 The User Datagram Protocol (UDP) demo applications show the use of standard UDP sockets. The
@@ -49,6 +52,7 @@ function also handles the receiving of messages from lower layers, i.e. UDP .
 |Destination Server port|__SERVER_PORT macro|See demo_udp_cli.c|
 |Client UDP port|__CLIENT_PORT macro|See demo_udp_cli.c|
 |Sending period|SEND_INTERVAL macro|See demo_udp_cli.c|
+_Table 4.3: UDP client demo_
 
 ###UDP Server
 The UDP server demo always waits for a data to receive. This demo works together with a UDP client
@@ -60,6 +64,7 @@ client. Configurable parameters are described in Table 4.4.
 |---------|-----------------------|----------|
 |UDP Server port|__SERVER_PORT macro|See demo_udp_srv.c|
 |Client UDP port|__CLIENT_PORT macro|See demo_udp_srv.c|
+_Table 4.4: UDP server demo_
 
 ##UDP Keep Alive
 This demo application provides DODAG visualization on a CETIC 6LBR router. The application sends
