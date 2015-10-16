@@ -1,3 +1,4 @@
+#Functional description emb6 Network Stack
 ##Event handling
 The event driver engine functioned as a lib between the contiki-based timer management and the emb6
 architecture without protothreads. The event handling is done in the evproc sources and headers. In the evproc.h all used event types are defined and the API functions are described for an easy use of the
