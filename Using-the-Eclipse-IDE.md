@@ -1,5 +1,6 @@
 # Installation Guide
 The installation guide describes the setup of the Eclipse IDE of the gcc toolchain for coding, flashing and debugging the emb6 targets.
+
 ##Supported Targets
 In the following table you will have an overview of the available targets with related information.
 
@@ -19,7 +20,6 @@ targets a cross-compiler and linker has to be installed. The emb6-Stack uses the
 
 * Download the latest version of Eclipse IDE for C/C++ Developers from official website (https://eclipse.org/downloads/), preferable versions are (Kepler, Luna, Mars)  
 * Additional installation instructions can be found on Eclipse CDT Downloads webpage (http://www.eclipse.org/cdt/downloads)
-
 
 ## GCC Toolchain
 ### GCC Toolchain for ARM and AVR architecture
