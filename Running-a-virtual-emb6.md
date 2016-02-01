@@ -26,7 +26,10 @@ To create a specific topology a configuration describing the nodes and the chann
 0x00AA			0x00BB
 0x00BB			0x00AA
 ```
-As the configuration shows it is only required to have the node address and in parallel the address of the node it is connected to. A second example is shown below and more example can be found in [lcmnetwork.conf](https://github.com/hso-esk/emb6/blob/develop/lcmnetwork.conf).
+As the configuration shows it is only required to have the node address and in parallel the address of the node(s) it is connected to. The left column represents a given node and the right column represents the nodes that it's connected to.
+<br>
+
+A second example is shown below and more example can be found in [lcmnetwork.conf](https://github.com/hso-esk/emb6/blob/develop/lcmnetwork.conf).
 
 
 ```
@@ -56,10 +59,10 @@ As the configuration shows it is only required to have the node address and in p
 To compile a demo application for a target that uses the virtual radio interface, a target called 'native' in `emb::6`, there are few configurations in [targets.scons](https://github.com/hso-esk/emb6/blob/develop/targets.scons) as a starting point. There are two configurations that run the [CoAP server](https://github.com/hso-esk/emb6/wiki/Demo-Applications#coap-server) '`cs_luxsrv`' and [client](https://github.com/hso-esk/emb6/wiki/Demo-Applications#coap-client) '`cs_luxcli`' demos using the virtual radio interface. To build for such a target it is as simple as executing scons with the necessary [building parameters](https://github.com/hso-esk/emb6/wiki/Building-options).
 <br>
 
-Before going to the build step it is necessary to install LCM on the Linux machine. More discription on how to do this can be found on the [LCM documentation](https://lcm-proj.github.io/build_instructions.html). After the installation is completed, to compile `emb::6` for a topology with two nodes as described above - node 0x00AA as CoAP server and node 0x00BB as CoAP client - it can be done with the following two commands. 
+Before going to the build step it is necessary to install LCM on the Linux machine. More description on how to do this can be found on the [LCM documentation](https://lcm-proj.github.io/build_instructions.html). After the installation is completed, to compile `emb::6` for a topology with two nodes as described above - node 0x00AA as CoAP server and node 0x00BB as CoAP client - it can be done with the commands shown below. The `--logger` option is used to enable debugging to demonstrate the messages exchanged on the radio interface. In addition, the `LOGGER_RADIO` macro in [emb6_conf.h](https://github.com/hso-esk/emb6/blob/develop/emb6/emb6_conf.h) has to be set to `TRUE` to enable debugging at the radio level.
 <pre>
-scons --target=cs_luxsrv --mac=0x00AA
-scons --target=cs_luxcli --mac=0x00BB
+scons --target=cs_luxsrv --mac=0x00AA --logger=3
+scons --target=cs_luxcli --mac=0x00BB --logger=3
 </pre>
 
 The last step is to run the executables as shown below.
@@ -67,3 +70,10 @@ The last step is to run the executables as shown below.
 #./bin/cs_luxsrv_0x00AA.elf
 #./bin/cs_luxcli_0x00BB.elf
 </pre>
+By running the demo applications the logging from the radio interface can be used for further analyzing the stack. 
+
+![virtual_radio_log_c](https://github.com/hso-esk/_meta/blob/master/virtual_radio_log_client.png)
+<br>*Virtual radio interface log - client*
+
+![virtual_radio_log_s](https://github.com/hso-esk/_meta/blob/master/virtual_radio_log_server.png)
+<br>*Virtual radio interface log - server*
