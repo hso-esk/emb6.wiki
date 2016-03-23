@@ -30,6 +30,7 @@ modular software design allowing it to be used even on very restricted devices.
 * [[Building options]]
 * [[Programming and Debugging]]
 * [[Porting Guide]]
+* [[Wake On Radio]]
 
 ## Further information
 
