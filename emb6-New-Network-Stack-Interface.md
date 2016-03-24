@@ -1,4 +1,4 @@
-### New Network Stack Interface
+## New Network Stack Architecture
 In order to support diverse protocols on different layers and ease configuration process a generic interface is employed among submodules of network stack of emb6. Architecture of the emb6 network stack as well as functionalities on different layers are shown in Fig. 1.
 
 <img src="https://github.com/hso-esk/_meta/blob/master/stackInterface.png" height="600">
@@ -7,7 +7,34 @@ In order to support diverse protocols on different layers and ease configuration
 The advantage of using generic interface can be demonstrated by sample configurations for 2 different platform, one using Atmel transceiver and the other using TI transceiver, in Fig. 1. The Atmel transceiver features Auto-Acknowledging, Retransmission as well as frame format for IEEE Std. 802.15.4, and therefore requires neither MAC nor PHY driver i.e. using MAC_NULL and PHY_NULL driver. Whereas, TI transceiver does not support such features, and hence requires a proper driver for MAC layer i.e. MAC_802154 and PHY_802154 drivers.
 From the Logical Link Layer up, both platform shares similar set of drivers.
 
-### API functions
+## Network Stack Layer Description
+#### Logical Link Security (LLS)
+This module is responsible for proving security services on specified incoming and outgoing frames. However current version of emb::6 does not support security on data link layer, and therefore a null driver of the logical link security shall be chosen at configuration.
+
+#### Logical Link Control (LLC)
+The LLC 802154 module is responsible for following tasks:
+- Constructing outgoing MAC frames
+- Parsing and verifying incoming MAC frames
+- Handling frame sequence number
+
+#### Medium Access Control (MAC)
+The MAC 802154 module provides a reliable link between two peer MAC entities via following tasks:
+- Handling auto-acknowledging if not available on radio transceivers
+- Performing retransmission
+- Employing Carrier Sense Multiple Access with Collision Avoidance (CSMA-CA) mechanism for channel access
+
+The MAC 802154 Ultra-Low-Energy (ULE) also provides common services like MAC 802154, but in lower-power manner. This module in fact implements a protocol named SmartMAC which allows devices to stay in sleep longer and offers good trade-offs between energy consumption and network latency. Functional operation of the SmartMAC protocol is described in more detail in <a href="https://github.com/hso-esk/emb6/wiki/SmartMAC">here</a>.
+
+#### Physical Layer (PHY)
+The PHY is responsible for the following tasks:
+- Constructing outgoing PHY frames
+- Parsing and verifying (i.e. CRC) incoming PHY frames
+- Proving clear channel assessment for CSMA-CA
+- Channel frequency selection
+- Activation and deactivation of the radio transceiver
+
+
+## Generic network stack API
 The following structure declares a generic interface for network submodule drivers, including Logicall Link Control (LLC), Medium Access Control (MAC), Physical Layer (PHY), and Radio Frequency (RF).
 ```cc
 /**
