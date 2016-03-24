@@ -125,4 +125,60 @@ void emb6_errorHandler(e_nsErr_t *p_err)
 }
 ```
 
+Supported error codes are enumerated and grouped for different layers. Troubleshooting process is therefore easier and quicker.
+```cc
+/**
+ * @brief   Netstack error code enumeration declaration
+ */
+typedef enum netstk_err
+{
+    /*
+     * Common error codes
+     */
+    NETSTK_ERR_NONE = 0U,
+    NETSTK_ERR_INIT,
+    NETSTK_ERR_BUSY,
+    NETSTK_ERR_BUF_OVERFLOW,
+    NETSTK_ERR_INVALID_ARGUMENT,
+    NETSTK_ERR_INVALID_FRAME,
+    NETSTK_ERR_TX_TIMEOUT,
+    NETSTK_ERR_TX_NOACK,
+    NETSTK_ERR_CMD_UNSUPPORTED,
+    NETSTK_ERR_CHANNEL_ACESS_FAILURE,
+    NETSTK_ERR_CRC,
+    NETSTK_ERR_BAD_FORMAT,
+    NETSTK_ERR_FATAL,
+
+    /*
+     * LLC error codes
+     */
+    NETSTK_ERR_LLC_XXX                      = 100U,
+
+    /*
+     * MAC error codes
+     */
+    NETSTK_ERR_MAC_XXX                      = 200U,
+    NETSTK_ERR_MAC_ULE_XXX                  = 250U,
+    NETSTK_ERR_MAC_ULE_UNSUPPORTED_FRAME,
+    NETSTK_ERR_MAC_ULE_LAST_STROBE,
+    NETSTK_ERR_MAC_ULE_BROADCAST_NOACK,
+    NETSTK_ERR_MAC_ULE_INVALID_ADDR,
+    NETSTK_ERR_MAC_ULE_TX_COLLISION_SAME_DEST,
+    NETSTK_ERR_MAC_ULE_TX_COLLISION_DIFF_DEST,
+    NETSTK_ERR_MAC_ULE_INVALID_ACK,
+    NETSTK_ERR_MAC_ULE_NO_STROBE,
+
+    /*
+     * PHY error codes
+     */
+    NETSTK_ERR_PHY_XXX                      = 300U,
+
+    /*
+     * RF error codes
+     */
+    NETSTK_ERR_RF_XXX                       = 400U,
+    NETSTK_ERR_RF_SEND                      = 401U,
+
+}e_nsErr_t;
+```
 
