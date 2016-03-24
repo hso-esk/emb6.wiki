@@ -55,3 +55,40 @@ SCons simplifies configuration procedure of the building process. It holds true 
 - Microprocessor-specific SConscript
 - targets.scons
 - bsp.scons
+
+#### Example for running CoAP server demo application on SiLab EFM32 Gecko paired with transceiver Atmel AT86RF212B
+Following steps shall be taken:
+
+**Step 1**: Create a new platform under bsp folder
+Supporting a new plat form shall start with creating a new folder under root/target/bsp. Name of the new folder shall specify MCU and RF of the platform, for example "efm32gecko_212b" in this case.
+```
+root
+|-- target
+    |-- bsp
+         `-- efm32gecko_212b
+```
+**Step 2**: Create platform-specific SConscript under the newly create folder
+
+
+
+**Step 3**: Extend bsp.scons script
+A BSP configuration description should be added to the bsp.scons script. Like name of the platform folder, identifier of BSP shall also specify MCU and RF of the platform.
+MAC Address attribute specifies last 2 bytes of MAC address assigned to the transceiver.
+txrx, mode attributes specifies respectively desired transmit power, sensitivity values, and modulation scheme for the transceiver. 
+```
+bsp += [{
+    'id'        : 'efm32gecko_212b',  'mac_addr' : '0xCAFE',
+    'txrx'      : ['11','-100'],      'mode'     :  qpsk100
+}]
+```
+
+**Step 4**: Extend targets.scons script
+A target configuration description should be added to the targets.scons script. The identifier shall start with prefix cs_ and application configuration attribute apps_conf is set to coap_srv, indicating CoAP Server demo application is used. 
+Parameter for function get_descr shall be identical to identifier of newly created BSP configuration. A sample configuration is as following:
+```
+trg += [{
+    'id'        : 'cs_efm32gecko_212b',
+    'apps_conf' : [ coap_srv ],
+    'bsp'       : get_descr(bsp, 'efm32gecko_212b')
+}]
+```
