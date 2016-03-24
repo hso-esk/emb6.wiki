@@ -23,6 +23,7 @@ modular software design allowing it to be used even on very restricted devices.
 ## User Documentation
 * [[emb6 New Network Stack Interface]]
 * [[Building emb6 with SCons]]
+* [[SmartMAC]]
 * [[Tips and Tricks]]
 
 ## Developer guide
