@@ -20,6 +20,10 @@ modular software design allowing it to be used even on very restricted devices.
 * [[Demo Applications]]
 * [[Running a virtual emb6]]
 
+## User Documentation
+* [[emb6 New Network Stack Interface]]
+* [[Tips and Tricks]]
+
 ## Developer guide
 
 * [[Coding Conventions]]
