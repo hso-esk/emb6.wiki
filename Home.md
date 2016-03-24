@@ -21,7 +21,7 @@ modular software design allowing it to be used even on very restricted devices.
 * [[Running a virtual emb6]]
 
 ## User Documentation
-* [[emb6 New Network Stack Interface]]
+* [[emb6 New Network Stack]]
 * [[Building emb6 with SCons]]
 * [[SmartMAC]]
 * [[Tips and Tricks]]
