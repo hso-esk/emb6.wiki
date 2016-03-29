@@ -76,8 +76,14 @@ Example setup:
 |Type of Modulation |MODULATION_QPSK100|
 *Example for target configuration*
 
-![SCons_Config_Targets_Xpro212](https://raw.github.com/hso-esk/_meta/master/InstallGuide_SCons_Config_Targets_Xpro212.png)
-*Target configuration with SCons in the file SConsTarget*
+```
+trg += [{
+    'id'        : 'cs_xpro_212',
+    'apps_conf' : [ coap_srv, udp_alive ],
+    'bsp'       : get_descr(bsp, 'samd20xpro_rf212')
+}]
+```
+*Supported target configurations with SCons can be found in root/targets.scons. Detailed descriptions on emb6's SCons building system are provided <a href="https://github.com/hso-esk/emb6/wiki/Building-emb6-with-SCons">here</a>.*
 
 ###SCons setup for the configurations
 To build the configurations using SCons the build command and the path has to be adapted as follow:  
@@ -96,3 +102,19 @@ the '.bat' extension, i.e. Build command: 'scons.bat --target=cs_xpro_212'.
 specific PATH variable as shown in figure above to get access to the tool chain. Adapt the settings described
 above to your local settings and add this path setting to all used configurations.  
 **Linux:** The build command is accordingly 'scons target=cs_xpro_212'. A special path setting is not necessary in the Linux environment.
+
+## **Windows: error The command line is too long**
+The error occurred because input of a command line during building process is too long. Information on command line string limitation is described <a href="https://support.microsoft.com/en-us/kb/830473">here</a>.
+A solution to this problem is to shorten identifier name of the target. Example below demonstrates the solution. The upper script uses a long identifier name, which causes the error. The lower script fixes the error with a short name.
+```
+trg += [{
+    'id'        : 'dc_stk3600_cc112x_long_name', # causes the error 'The command line is too long' on Windows
+    ...
+}]
+``` 
+``` 
+trg += [{
+    'id'        : 'dcStk1120',	# a shorter name that fixes the error
+    ...
+}]
+``` 
