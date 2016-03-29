@@ -103,7 +103,7 @@ specific PATH variable as shown in figure above to get access to the tool chain.
 above to your local settings and add this path setting to all used configurations.  
 **Linux:** The build command is accordingly 'scons target=cs_xpro_212'. A special path setting is not necessary in the Linux environment.
 
-## **Windows: error The command line is too long**
+## **Windows error: The command line is too long**
 The error occurred because input of a command line during building process is too long. Information on command line string limitation is described <a href="https://support.microsoft.com/en-us/kb/830473">here</a>.
 A solution to this problem is to shorten identifier name of the target. Example below demonstrates the solution. The upper script uses a long identifier name, which causes the error. The lower script fixes the error with a short name.
 ```
