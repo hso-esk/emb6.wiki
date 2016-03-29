@@ -117,4 +117,7 @@ trg += [{
     'id'        : 'dcStk1120',	# a shorter name that fixes the error
     ...
 }]
-``` 
+```
+
+## **Errors on some GNU ARM GCC toolchain**
+While building the emb6 stack, C library related errors might occur on some specific versions of the GNU ARM GCC toolchain. Therefore it is recommended to use version 4.9.2015q3 for building the stack.
