@@ -3,7 +3,7 @@ Building emb6 stack is done via a set of SCons script files.
 
 ```
 root
-|-- SConscript
+|-- SConscript                                  (1)
 |-- SConstruct
 |-- targets.scons
 |-- demo
@@ -19,14 +19,14 @@ root
     |   |-- <arch_name
     |       |-- <mcu_name>
     |           |-- <vendor_name>
-    |               |-- SConscript
+    |               |-- SConscript              (2)
     |               `-- toolchain
     |                   |-- <compiler_name>
-    |                       |-- SConsript
+    |                       |-- SConsript       (3)
     |-- bsp
          |-- bsp.scons
          `-- <platform_name>
-             |-- SConscript
+             |-- SConscript                     (4)
 ```
 
 #### SConstruct
@@ -34,10 +34,10 @@ The Sconstruct file is the main input file that SCons reads to control the build
 
 #### SConscript(s)
 The SConscript files are used to share different types of environment variables.
-- Main SConscript: handles compiling, creating different outputs, and cleaning process.
-- Application variables: define application-specific symbols and set of directories where C files necessary for the application can be found. 
-- Microprocessor variables: define name of toolchain-specific programming tools (i.e. Assembly Compiler, C Compiler, Linker), and generic compiling and linking options.
-- Platform variables: provide descriptions of microprocessor and radio transceiver to use, and platform-specific symbols for compiling and linking process.
+- **Main SConscript (1)**: handles compiling, creating different outputs, and cleaning process.
+- **Application variables (2)**: define application-specific symbols and set of directories where C files necessary for the application can be found. 
+- **Microprocessor variables (3)**: define name of toolchain-specific programming tools (i.e. Assembly Compiler, C Compiler, Linker), and generic compiling and linking options.
+- **Platform variables (4)**: provide descriptions of microprocessor and radio transceiver to use, and platform-specific symbols for compiling and linking process.
 
 #### targets.scons
 This file contains list of target-specific configurations which define following parameters:
