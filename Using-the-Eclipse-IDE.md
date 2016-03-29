@@ -8,6 +8,8 @@ In the following table you will have an overview of the available targets with r
 |-----------------|--------------------|-----------------|-----------------|--------|
 |Atany900         |ATMEGA1281          |AT86RF212        |avr-gcc          |[AVaRICE](http://avarice.sourceforge.net/) |
 |Efm32stk3600     |EFM32LG990F256      |AT86RF212b       |arm-none-eabi-gcc|[J-Link](https://www.segger.com/jlink-software.html)  |
+|Efm32stk3600     |EFM32LG990F256      |TI CC1120        |arm-none-eabi-gcc|[J-Link](https://www.segger.com/jlink-software.html)  |
+|Efm32stk3600     |EFM32LG990F256      |TI CC1200        |arm-none-eabi-gcc|[J-Link](https://www.segger.com/jlink-software.html)  |
 |SamD20XplainedPro|SAMD20J18           |AT86RF212b       |arm-none-eabi-gcc|[OpenOCD](http://openocd.org/) |
 |Atany900pro      |SAMD20G18           |AT86RF212b       |arm-none-eabi-gcc|[OpenOCD](http://openocd.org/)|
 |X86              |Linux               |Native (LCM)     |gcc              |gdb     |
