@@ -3,49 +3,49 @@ Building emb6 stack is done via a set of SCons script files.
 
 ```
 root
-|-- SConscript                                  (1)
-|-- SConstruct
-|-- targets.scons
+|-- SConstruct                                  (1)
+|-- SConscript                                  (2)
+|-- targets.scons                               (3)
 |-- demo
 |   |-- <app_name>
 |       |-- client
-|       |   |-- SConscript 
+|       |   |-- SConscript                      (4)
 |       |
 |       `-- server
-|           |-- SConscript 
+|           |-- SConscript                      (5)
 |    
 |-- target
     |-- arch
     |   |-- <arch_name
     |       |-- <mcu_name>
     |           |-- <vendor_name>
-    |               |-- SConscript              (2)
+    |               |-- SConscript              (6)
     |               `-- toolchain
     |                   |-- <compiler_name>
-    |                       |-- SConsript       (3)
+    |                       |-- SConsript       (7)
     |-- bsp
-         |-- bsp.scons
+         |-- bsp.scons                          (8)
          `-- <platform_name>
-             |-- SConscript                     (4)
+             |-- SConscript                     (9)
 ```
 
-#### SConstruct
+#### SConstruct (1)
 The Sconstruct file is the main input file that SCons reads to control the build. In emb6, the SConstruct file is responsible for organizing environment variables which are then fed to main SConscript for building processes.
 
 #### SConscript(s)
 The SConscript files are used to share different types of environment variables.
-- **Main SConscript (1)**: handles compiling, creating different outputs, and cleaning process.
-- **Application variables (2)**: define application-specific symbols and set of directories where C files necessary for the application can be found. 
-- **Microprocessor variables (3)**: define name of toolchain-specific programming tools (i.e. Assembly Compiler, C Compiler, Linker), and generic compiling and linking options.
-- **Platform variables (4)**: provide descriptions of microprocessor and radio transceiver to use, and platform-specific symbols for compiling and linking process.
+- **Main SConscript (2)**: handles compiling, creating different outputs, and cleaning process.
+- **Application variables (4)(5)**: define application-specific symbols and set of directories where C files necessary for the application can be found. 
+- **Microprocessor variables (6)(7)**: define name of toolchain-specific programming tools (i.e. Assembly Compiler, C Compiler, Linker), and generic compiling and linking options.
+- **Platform variables (9)**: provide descriptions of microprocessor and radio transceiver to use, and platform-specific symbols for compiling and linking process.
 
-#### targets.scons
+#### targets.scons (3)
 This file contains list of target-specific configurations which define following parameters:
 - Unique configuration identifier
 - Description of applications that the configuration uses
 - Description of platform for which the configuration is built
 
-#### bsp.scons
+#### bsp.scons (8)
 This file contains list of platform descriptions with following attributes:
 - Unique platform identifier
 - Platform configuration options such as MAC address, modulation scheme for the transceiver.
