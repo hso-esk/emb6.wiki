@@ -103,7 +103,8 @@ specific PATH variable as shown in figure above to get access to the tool chain.
 above to your local settings and add this path setting to all used configurations.  
 **Linux:** The build command is accordingly 'scons target=cs_xpro_212'. A special path setting is not necessary in the Linux environment.
 
-## **Windows error: The command line is too long**
+## Errors
+#### **'The command line is too long' on Windows**
 The error occurred because input of a command line during building process is too long. Information on command line string limitation is described <a href="https://support.microsoft.com/en-us/kb/830473">here</a>.
 A solution to this problem is to shorten identifier name of the target. Example below demonstrates the solution. The upper script uses a long identifier name, which causes the error. The lower script fixes the error with a short name.
 ```
@@ -119,5 +120,45 @@ trg += [{
 }]
 ```
 
-## **Errors on some GNU ARM GCC toolchain**
-While building the emb6 stack, C library related errors might occur on some specific versions of the GNU ARM GCC toolchain. Therefore it is recommended to use version 4.9.2015q3 for building the stack.
+#### **Errors on some versions of GNU ARM GCC toolchain**
+While building the emb6 stack, C library related errors might occur on some specific versions of the GNU ARM GCC toolchain:
+* **4.8 2014q3**: This doesn't have "strings.h" or functions such as 'strncasecmp' and 'strcasecmp' are not provided by the default "string.h" header. Therefore we had a macro switch in root/emb6/src/apl/dns/resolv.c "#ifdef __SDCC" which includes the functions locally. A (__SDCC  = 1) def was added in the SConscript of target/arch/arm/cm3/toolchain/GCC/SConscript. This was done as I was using the efm32 at that moment.
+* **4.9 2015q3**: In this version of the GNU ARM tools the above mentioned functions are already provided in "string.h". Therefore there was an error as the functions were overridden with a different signature. 
+* **5.2 2015q4**: The initial problem was solved but another error happened. There is an error in the generated from the libraries of the corex m0 architecture, as shown below:
+```
+In file included from target\arch\arm\cm0plus\atmel\device\common\inc/cycle_counter.h:46:0,
+                 from target\arch\arm\cm0plus\atmel\device\common\inc/delay.h:64,
+                 from target\arch\arm\cm0plus\atmel\device\common\src\cycle_counter.c:44:
+target\arch\arm\cm0plus\atmel\device\utils\inc/compiler.h:953:50: error: 's' undeclared here (not in a function)
+ #   define OPTIMIZE_HIGH __attribute__((optimize(s)))
+                                                  ^
+target\arch\arm\cm0plus\atmel\device\common\src\cycle_counter.c:55:1: note: in expansion of macro 'OPTIMIZE_HIGH'
+ OPTIMIZE_HIGH
+```
+Therefore it is recommended to use version **4.9.2015q3** with a small workaround in root/emb6/src/apl/dns/resolv.c. Following lines of code 
+```
+#ifdef __SDCC
+static int
+strncasecmp(const char *s1, const char *s2, size_t n)
+{
+  /* TODO: Add case support! */
+  return strncmp(s1, s2, n);
+}
+static int
+strcasecmp(const char *s1, const char *s2)
+{
+  /* TODO: Add case support! */
+  return strcmp(s1, s2);
+}
+#else
+#ifdef IAR_COMPILER
+#include <string.h>
+#else
+#include <strings.h>    // not found in IAR
+#endif
+#endif /* __SDCC */
+```
+shall be replaced by
+```
+#include <string.h>
+```
