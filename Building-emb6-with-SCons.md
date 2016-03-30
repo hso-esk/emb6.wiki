@@ -14,9 +14,8 @@ root
 |       `-- server
 |           |-- SConscript                      (5)
 |
-|-- demo
-|   |-- emb6
-|       |-- SConscript                          (6)
+|-- emb6
+|   |-- SConscript                          (6)
 |
 |-- target
     |-- arch
