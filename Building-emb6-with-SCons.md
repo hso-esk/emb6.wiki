@@ -15,7 +15,7 @@ root
 |           |-- SConscript                      (5)
 |
 |-- emb6
-|   |-- SConscript                          (6)
+|   |-- SConscript                              (6)
 |
 |-- target
     |-- arch
