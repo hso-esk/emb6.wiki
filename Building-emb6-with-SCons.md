@@ -13,20 +13,24 @@ root
 |       |
 |       `-- server
 |           |-- SConscript                      (5)
-|    
+|
+|-- demo
+|   |-- emb6
+|       |-- SConscript                          (6)
+|
 |-- target
     |-- arch
     |   |-- <arch_name>
     |       |-- <mcu_name>
     |           |-- <vendor_name>
-    |               |-- SConscript              (6)
+    |               |-- SConscript              (7)
     |               `-- toolchain
     |                   |-- <compiler_name>
-    |                       |-- SConsript       (7)
+    |                       |-- SConsript       (8)
     |-- bsp
-         |-- bsp.scons                          (8)
+         |-- bsp.scons                          (9)
          `-- <platform_name>
-             |-- SConscript                     (9)
+             |-- SConscript                     (10)
 ```
 
 #### SConstruct (1)
@@ -36,8 +40,9 @@ The Sconstruct file is the main input file that SCons reads to control the build
 The SConscript files are used to share different types of environment variables.
 - **Main SConscript (2)**: handles compiling, creating different outputs, and cleaning process.
 - **Application variables (4)(5)**: define application-specific symbols and set of directories where C files necessary for the application can be found. 
-- **Microprocessor variables (6)(7)**: define name of toolchain-specific programming tools (i.e. Assembly Compiler, C Compiler, Linker), and generic compiling and linking options.
-- **Platform variables (9)**: provide descriptions of microprocessor and radio transceiver to use, and platform-specific symbols for compiling and linking process.
+- **emb6 submodule variables (6)**: specify location of C files of each emb6 submodule.
+- **Microprocessor variables (7)(8)**: define name of toolchain-specific programming tools (i.e. Assembly Compiler, C Compiler, Linker), and generic compiling and linking options.
+- **Platform variables (10)**: provide descriptions of microprocessor and radio transceiver to use, and platform-specific symbols for compiling and linking process.
 
 #### targets.scons (3)
 This file contains list of target-specific configurations which define following parameters:
@@ -45,16 +50,16 @@ This file contains list of target-specific configurations which define following
 - Description of applications that the configuration uses
 - Description of platform for which the configuration is built
 
-#### bsp.scons (8)
+#### bsp.scons (9)
 This file contains list of platform descriptions with following attributes:
 - Unique platform identifier
 - Platform configuration options such as MAC address, modulation scheme for the transceiver.
 
 ## Add support for a new platform (MCU combined with RF)
 SCons simplifies configuration procedure of the building process. It holds true also when a new platform needs to be added to the emb6 building system. Following SCons files shall be updated in corresponding to their functionality mentioned earlier.
-- Microprocessor-specific SConscript
-- targets.scons
-- bsp.scons
+- targets.scons (3)
+- Microprocessor-specific SConscript (7)(8)
+- bsp.scons (9)
 
 #### Example for running CoAP server demo application on SiLab EFM32 Gecko paired with transceiver Atmel AT86RF212B
 **Step 1: Create a new platform under bsp folder**. Supporting a new platform shall start with creating a new folder under root/target/bsp, which provides platform-specific configuration for emb6 stack. Name of the new folder shall specify MCU and RF of the platform, for example "efm32gecko_212b" in this case.
