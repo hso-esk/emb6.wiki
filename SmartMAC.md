@@ -34,7 +34,51 @@ In case of broadcasting, the sender shall ignore any frames received within succ
 
 
 ## 4. SmartMAC configuration
+Implementation of SmartMAC is done via a number of C files as following:
+```
+root
+|-- emb6
+    |-- inc
+    |   |-- dll
+    |       |-- mac
+    |           |-- mac_ule.h
+    |           |-- smartmac_framer.h
+    |
+    |-- src
+        |-- dll
+            |-- mac
+                |-- mac_802154_ule.c
+                |-- smartmac_framer.c
+```
+In order to use the SmartMAC in a demo application, one shall configure the emb6 stack to use SmartMAC driver _MACDrv802154ULE_ for MAC layer. This is done in the C file board_conf.c in following directory root/target/bsp/<platform_name>, for example:
+```cc
+/**
+ * @brief   Configure Board Support Package module
+ *
+ * @param   ps_ns   Point to network stack structure
+ * @return  1 if success; otherwise 0
+ */
+uint8_t board_conf(s_ns_t *p_netstk)
+{
+    uint8_t c_ret = 1;
+
+    if (p_netstk != NULL) {
+        p_netstk->dllc  = &DLLCDrv802154;
+        p_netstk->mac   = &MACDrv802154ULE;
+        p_netstk->phy   = &PHYDrv802154;
+        p_netstk->rf    = &RFDrvCC112x;
+    }
+    else {
+        LOG_ERR("Network stack pointer is NULL");
+        c_ret = 0;
+    }
+
+    return c_ret;
+}
+```
+
 
 ## 5. References
 [1] Michael Buettner, Gary V. Yee, Eric Anderson, Richard Han Department of Computer Science University of Colorado, Boulder, "X-MAC: A Short Preamble MAC Protocol for Duty-Cycled Wireless Sensor Networks", SenSys’06, November 1-3, 2006, Boulder, Colorado, USA.
+
 [2] Texas Instruments, Application Report SWRA428A: "CC112x/CC120x RX Sniff Mode", October 2013
