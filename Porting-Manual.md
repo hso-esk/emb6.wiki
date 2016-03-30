@@ -127,4 +127,4 @@ Appropriate SConscripts (7) and (8) as described in see <a href="https://github.
 A HAL implementation of the mircoprocessor shall be provided under folder _target/mcu/<mcu_name>_ and use the emb6-specific API functions declared in _target.h_
 
 ## 5. Ports to platform
-
+A detailed description and example on ports to a new platform is provided in section "Add support for a new platform" in chapter <a href="https://github.com/hso-esk/emb6/wiki/Building-emb6-with-SCons">Building emb6 with SCons</a>.
