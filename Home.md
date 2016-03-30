@@ -35,7 +35,6 @@ modular software design allowing it to be used even on very restricted devices.
 * [[Using the Eclipse IDE]]
 * [[Building options]]
 * [[Programming and Debugging]]
-* [[Porting Guide]]
 * [[Porting Manual]]
 * [[Wake On Radio]]
 
