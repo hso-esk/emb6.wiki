@@ -58,7 +58,11 @@ static uint8_t loc_demoAppsInit (void)
   return 1;
 }
 ```
-- Define a new variable indicating the application in targets.scons using this format `<app_name> = ('path', 'to', 'the', 'application')`. For example following code defines a variable named coap_srv, which indicates CoAP server demo application, and its value specifies where implementation of the demo application can be found i.e. root/demo/coap/server.
+- Create SConsript in accordance with the application. The SConscript shall specify 
+
+
+
+- Define a new variable indicating the application in targets.scons using this format `<app_name> = ('path', 'to', 'the', 'application')`. For example following code defines a variable named coap_srv, which indicates CoAP server demo application, and its value specifies where implementation of the demo application and its SConscript file can be found i.e. root/demo/coap/server.
 ```
 coap_srv = ('coap', 'server')
 ```
