@@ -9,7 +9,7 @@ The SmartMAC is an asynchronous communication protocol, which is derived  from  
 <img src="https://github.com/hso-esk/_meta/blob/master/SmartMAC_functionalDiagram.png" height="450">
 <br>_Fig. 1: Operation of SmartMAC protocol_ [1]
 
-Nevertheless, SmartMAC was designed to tackle a fundermental drawback in X-MAC. That is the long and continuous idle listening periods [1]. The SmartMAC addressed the problem by introducing usage of hardware-accelerated <a href="https://github.com/hso-esk/emb6/wiki/Wake-On-Radio">Wake-On-Radio</a> (WOR) as well as an extension to IEEE802.15.4 in frame format, see Fig. 2.
+Nevertheless, SmartMAC was designed to tackle a fundermental drawback in X-MAC. That is the long and continuous idle listening periods [1]. The SmartMAC addressed the problem by introducing usage of hardware-accelerated <a href="https://github.com/hso-esk/emb6/wiki/Wake-On-Radio">Wake-On-Radio</a> (WOR) as well as an extension to IEEE802.15.4(g) in frame format, see Fig. 2.
 
 <img src="https://github.com/hso-esk/_meta/blob/master/SmartMAC_FrameFormats.png" height="300">
 <br>_Fig. 2: SmartMAC frame formats_
@@ -30,10 +30,48 @@ Upon reception of the valid strobe ACK, the sender shall transmit the actual uni
 
 In case of broadcasting, the sender shall ignore any frames received within successive strobes. Upon successful transmission of the last strobe, it shall transmit the actual broadcast frame. 
 
-## 3. SmartMAC timing parameters
+### 3.3. Loosely-synchronous mode
+In normal operation mode, a sender using SmartMAC is required to transmit strobes as soon as it detects the medium is free. This might lead to wasted energy in sender as connection has been established. The SmartMAC addresses this problem by introducing another working mode named Loosely-Synchronous Mode. 
+The concept of the latter mode is quite simple. Each time a successful waking up process is done (i.e. the sender receives the valid strobe ACK frame in time), SmartMAC records information of the receiver. Upon such records, SmartMAC is then able to predict when a tracked receiver might wake up and then transmit just a few strobes in advance. As a result, the sender is able to save much energy per strobe transmisison.
 
+## 3. SmartMAC timing parameters
+### 3.1. Strobe ACK wait duration
+This is a period of time inserted between successive strobes, see Fig. 3. The strobe ACK wait duration should be long enough for the intended receiver to process the strobe and reply with a valid strobe ACK. Depending on version of IEEE Std 802.15.4 being used, data rate, and preamble length, one can easily compute length of the strobe ACK and then derive the minimum strobe ACK wait duration. The parameter is declared in file emb6_conf.h under root/emb6 directory.
+```cc
+#define MAC_ULE_PORT_STROBE_TX_GAP_TIME_IN_MS           (uint32_t)(  10u )
+```
+
+<img src="https://github.com/hso-esk/_meta/blob/master/SmartMAC_timingDiagram.png" height="300">
+<br>_Fig. 3: Timing diagram of SmartMAC protocol_ [1]
+
+
+### 3.2. Channel scan duration
+The scan duration shall be long enough so that the preamble transmission always overlap at least one sniff period of the channel scan, as illustrated in Fig. 3. Therefore the minimum applicable value for the scan duration must meet following requirement:
+```
+t_scan >= t_gap + t_sniff + t_tx_strobe_payload + t_tx_sync 
+```
+where _t_scan_ is the channel scan duration; _t_gap_ is time gap between successive strobes or strobe ACK wait duration; _t_tx_strobe_data_ is the time needed to transmit strobe payload; and _t_tx_sync_ is the transmission time of strobe SYNC fields. Like for the strobe ACK wait duration, the minimum value for a channel scan period can be easily computed, given version of IEEE Std 802.15.4, preamble length, and data rate.
+The parameter is declared as following in file emb6_conf.h under root/emb6 directory.
+```cc
+#define MAC_ULE_PORT_SCAN_DURATION_IN_MS                (uint32_t)(  25u )
+```
+
+### 3.3. Power-on period
+The power-on period specifies the time duration beween 2 successive wake-up interval, as shown in Fig. 2. The longer the sleeping period of a node is, the less energy it spends in idle listening. Nevertheless, the transmitter is required to transmit the strobes longer.
+The parameter is declared as following in file emb6_conf.h under root/emb6 directory.
+```cc
+#define MAC_ULE_CFG_POWERUP_INTERVAL_IN_MS              (uint32_t)( 500u )
+```
+
+### 3.3. Strobes transmision duration
+The strobe transmission duration is the maximum time allowed for the sender to transmit the strobes. In order to increase reliability of SmartMAC protocol, the maxium transmission duration is set to 2 time the sleeping period.
+```cc
+#define MAC_ULE_CFG_STROBE_TX_INTERVAL_IN_MS           (MAC_ULE_CFG_POWERUP_INTERVAL_IN_MS * 2)
+```
 
 ## 4. SmartMAC configuration
+### 4.1. Selection of SmartMAC driver
+
 Implementation of SmartMAC is done via a number of C files as following:
 ```
 root
@@ -75,6 +113,20 @@ uint8_t board_conf(s_ns_t *p_netstk)
 
     return c_ret;
 }
+```
+
+### 4.2. Configure SmartMAC driver parameters
+
+Performance of SmartMAC protocol can be altered via a number of parameters which are declared in emb6_conf.h and prefixed with MAC_ULE_CFG_. However, current implementation of SmartMAC allow configurations in power-on period and loosely-synchronous mode.
+```cc
+#define MAC_ULE_CFG_LOOSE_SYNC_EN                      (TRUE)
+#define MAC_ULE_CFG_POWERUP_INTERVAL_IN_MS             (uint32_t)(  500u )
+#define MAC_ULE_CFG_STROBE_TX_INTERVAL_IN_MS           (MAC_ULE_CFG_POWERUP_INTERVAL_IN_MS * 2)
+
+#if (MAC_ULE_CFG_LOOSE_SYNC_EN == TRUE)
+#define MAC_ULE_CFG_PWRON_TBL_SIZE                     (uint8_t )(   3u  )
+#define MAC_ULE_CFG_QTY_STROBE_SENT_IN_ADVANCE         (uint8_t )(   3u  )      /*!< variable   */
+#endif
 ```
 
 
