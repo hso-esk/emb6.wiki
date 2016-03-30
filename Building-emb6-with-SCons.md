@@ -16,7 +16,7 @@ root
 |    
 |-- target
     |-- arch
-    |   |-- <arch_name
+    |   |-- <arch_name>
     |       |-- <mcu_name>
     |           |-- <vendor_name>
     |               |-- SConscript              (6)
