@@ -35,7 +35,7 @@ root
 #### SConstruct (1)
 The Sconstruct file is the main input file that SCons reads to control the build. In emb6, the SConstruct file is responsible for organizing environment variables which are then fed to main SConscript for building processes.
 
-#### SConscript(s)
+#### SConscripts
 The SConscript files are used to share different types of environment variables.
 - **Main SConscript (2)**: handles compiling, creating different outputs, and cleaning process.
 - **Application variables (4)(5)**: define application-specific symbols and set of directories where C files necessary for the application can be found. 
