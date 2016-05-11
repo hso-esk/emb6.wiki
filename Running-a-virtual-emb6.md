@@ -92,14 +92,36 @@ Virtual Border Router Interface is developed based on pseudo terminal (pty) to p
 
 * 6LBR is installed with [release version 1.3.3](https://github.com/cetic/6lbr/wiki/Releases)
 
-* File [slip-dev.patch](https://github.com/hso-esk/emb6/tree/feature/virtualbr/tools/6lbr/patches) is used for noting the difference between the original 6LBR source code and the 6LBR source code used in this simulation. In this case, specially, it is necessary to delete one condition check of the original 6LBR module to build communication of sides of pty. In oder to apply file .patch in Linux PC, we use this following command:
+* The following patch (slip-dev.patch) is used for noting the difference between the original 6LBR source code and the 6LBR source code used in this virtualization. In this case, specially, it is necessary to delete one condition check of the original 6LBR module to build communication of sides of pty. 
+
+<pre>
+diff --git a/examples/6lbr/platform/native/slip-dev.c b/examples/6lbr/platform/native/slip-dev.c
+index c4741f5..ff29981 100644
+--- a/examples/6lbr/platform/native/slip-dev.c
++++ b/examples/6lbr/platform/native/slip-dev.c
+@@ -442,12 +442,6 @@ stty_telos(int fd)
+     LOG6LBR_FATAL("tcsetattr() : %s\n", strerror(errno));
+     exit(1);
+   }
+-
+-  i = TIOCM_DTR;
+-  if(ioctl(fd, TIOCMBIS, &i) == -1) {
+-    LOG6LBR_FATAL("ioctl() : %s\n", strerror(errno));
+-    exit(1);
+-  }
+ #endif
+
+   usleep(10 * 1000);            /* Wait for hardware 10ms. */
+</pre>
+
+In oder to apply file .patch in Linux PC, we use this following command:
 <pre>
     git apply slip-dev.patch
 </pre>
 
 ## Run demo with Boder Router Virtualization
 
-One thing that should be taken into account is that name of the slave side of pty changes anytime when running the demo. That leads to change value of the parameter DEV_RADIO in the [6LBR.conf](https://github.com/hso-esk/emb6/blob/feature/virtualbr/tools/6lbr/config/6lbr.conf). It would be appreciated if making the file 6LBR.conf fixed. To do this, the name of slave side of pty is symlinked to '```/dev/6lbr/if```' by employing symlink in this demo. It means that it is not necessary to change value of parameter DEV_RADIO in the 6LBR.conf anytime when running the demo.
+It should be taken into account  that the name of the slave side pty changes anytime when running the demo. That might require to  change value of the parameter DEV\_RADIO in the 6LBR.conf configuration file. Since its more usable if the file file 6LBR.conf is fixed, the name of slave side of pty is symlinked to '```/dev/6lbr/if```' by employing symlink in this demo. It means that it is not necessary to change value of parameter DEV\_RADIO in the 6LBR.conf anytime when running the demo. Instead it can be fixed to '```/dev/6lbr/if```'.
 <br>
 So, in order to run this symlink on your computer, it is very important to change the directory mode bits of "/dev/6lbr". To do this, firstly, a 6lbr directory is created in '```/dev/```'. Secondly, the file mode bits are changed as fllows:
 <pre>
@@ -107,12 +129,12 @@ sudo mkdir dev/6lbr
 sudo chmod 777 dev/6lbr
 </pre>
 
-In this demo, configurations of target and application are defined in [targets.scons](https://github.com/hso-esk/emb6/blob/feature/virtualbr/targets.scons). In particular, the external interface application '```exif```' runs on the target '```if_lux```' that simulates Linux PC. To build and run this demo on PC Linux, for example, the following commands are implemented:
+In this demo, configurations of target and application are defined in [targets.scons](https://github.com/hso-esk/emb6/blob/develop/targets.scons). In particular, the external interface application '```exif```' runs on the target '```if_lux```' that simulates Linux PC. To build and run this demo on PC Linux, for example, the following commands are implemented:
 <pre>
 scons --target=if_lux --mac=0x00BB --logger=3
 build/if_lux_0x00BB/if_build_0x00BB.elf
 </pre>
-This example assigns 0x00BB to MAC address. The '```--logger```' option is used to enable debugging to demonstrate the messages exchanged. And it is optional. In this case, all of LOGGER_xxx macros in [emb6_conf.h](https://github.com/hso-esk/emb6/blob/feature/virtualbr/emb6/emb6_conf.h) are set to FALSE. 
+This example assigns 0x00BB to MAC address. The '```--logger```' option is used to enable debugging to demonstrate the messages exchanged. And it is optional. In this case, all of LOGGER_xxx macros in [emb6_conf.h](https://github.com/hso-esk/emb6/blob/develop/emb6/emb6_conf.h) are set to FALSE. 
 Then, to know for certain about whether or not the symlink exits, it is necessary to check the symlink in the '```/dev/6lbr```' by the following command:
 <pre>
 ls -l dev/6lbr
