@@ -2,6 +2,9 @@
 ## Introduction
 The virtualization in `emb::6` is a mechanism to compile and run the stack on a Linux machine, instead of an embedded device. The radio interface is virtualized to use [ Lightweight Communication and Marshalling (LCM)](https://lcm-proj.github.io/). This enables developers to experiment with emb::6 with out the need to have the necessary embedded hardware.
 
+## Requirements
+Currently it is possible to run a virtualization of `emb::6` within a linux machine. Therefore it is required to install the [ Lightweight Communication and Marshalling (LCM)](https://github.com/lcm-proj/lcm) modules and libraries.
+
 ## Creating a topology
 LCM provides a publish/subscribe message passing model. With two network nodes in place, LCM creates a communication channel that is similar with a bus topology. Any message sent on the channel is broadcasted on the bus and received by the other node. When creating a topology with multiple nodes or multiple channels the same logic is extended to result in multiple bus topologies along with broadcast on each topology.
 <br>
