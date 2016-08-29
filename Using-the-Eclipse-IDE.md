@@ -59,7 +59,7 @@ Win32-Extensions for Windows is required. Download the from following URL:
 * Phyton version 2.7.9: https://www.python.org/downloads/release/python-279/    
 **Warning:** SCons requires a Phyton version below 3.0.  
 * Phyton-Win32-Extensions for version 2.7.9: http://sourceforge.net/projects/pywin32/files/
-* SCons version 2.3.4: http://www.scons.org/download.php
+* SCons version 2.5.0: http://scons.org/pages/download.html
 
 ###Setup the target cofigurations
 SCons provide the possibility to set up the several required target configuration in the SConsTarget file.
