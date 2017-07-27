@@ -70,8 +70,8 @@ scons --demos=UDPCli --bsp=native --net=rpl-router --os=none --mac=0x00BB --logg
 
 The last step is to run the executables as shown below.
 <pre>
-#./bin/cs_luxsrv_0x00AA.elf
-#./bin/cs_luxcli_0x00BB.elf
+#./bin/UDPSrv-rpl-dagroot-native-none_0x00AA.elf 
+#./bin/UDPCli-rpl-router-native-none_0x00BB.elf 
 </pre>
 By running the demo applications the logging from the radio interface can be used for further analyzing the stack. 
 
